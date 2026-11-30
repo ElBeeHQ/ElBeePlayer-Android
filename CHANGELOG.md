@@ -10,6 +10,63 @@ whether to update: 3 to 6 bullets, each a whole sentence in everyday words sayin
 Bullet names in the other sections say what changed ("A page for every film"), not just where ("Film page").
 Scripts/publish-release.sh reads it, and scripts/release_notes.py refuses an entry with no "### In short". -->
 
+## v0.3.21: Sharper on the Big Screen (29 November 2026)
+This update tidies the TV's Home, Settings and Live TV, makes choosing your languages quick, and adds voice search.
+
+### In short
+- The sport row on Home shows real live fixtures only, as "Team v Team" with the competition and the kick-off, one card per fixture however many channels carry it.
+- The TV's side menu has seven entries: Search, Home, Live TV, TV Guide, Movies, Series and Settings.
+- The app looks for a new version each time it starts.
+- Settings on the TV now shows the whole list down to the foot of the screen.
+- Choosing your languages is quicker: picking one language from All Languages chooses just that one, and the change shows straight away, usually with no new download.
+- On Live TV you can move along the category words to reach every category, and channel numbers start at 1.
+- You can search by voice: a mic button on Google TV and phones, and the remote's mic button on Fire TV.
+- Scanning a TV's code with a phone that doesn't have ElBee Player opens a page that says what to do.
+
+### Sport on Home
+- **Fixtures, not programmes:** a card is a match ("Team v Team") or a named live session (a race, qualifying, a golf round, a day of a cricket match, a fight card). Highlights, repeats, classics, previews, magazines, news, studio shows and titles that only say Live are left out.
+- **One card per fixture:** the same match on several channels or feeds (HD, 4K, backups) is one card on the best feed, saying how many other channels carry it. Women's and men's matches stay apart.
+- **The competition beside the sport** when the guide names it, and the kick-off in your local time; a fixture whose guide time disagrees with the kick-off its title gives with a time zone (UK, Central European, US, Australian Eastern, India) isn't shown.
+- **Rugby league and rugby union** are told apart, and American football is never Football.
+- **Your country first:** your own country's channels lead, then what's on now and what starts soonest.
+- **Today, not This Afternoon:** the row's heading never names a part of the day still to come; early in the day it says Today.
+- **One channel never fills the row**, and categories of repeats aren't read for it.
+- **First focus on top:** with no banner, Home opens on the sport row's first card (TV).
+- **Google Play invitation:** the invitation to test on Google Play no longer shows on devices without Google Play, such as Fire TV.
+- **The week's fixtures:** See All on the sport row opens every fixture from today and the next seven days, by day, sport and competition; what's on plays and what's to come offers Remind Me.
+- **Watch On:** hold OK on a sport card or fixture (TV; the Menu key too), or press and hold it (phone), to choose which of the channels showing it to watch.
+
+### TV
+- **Seven entries in the side menu:** Search, Home, Live TV, TV Guide, Movies, Series and Settings, larger and easier to read. Recently Added is on Home; Radio opens from the Radio word along the top of Live TV. The playlist and what's playing are in the header; to go back to what's playing, press Play/Pause with the menu open, or Back on Home's menu while something plays.
+- **Settings shows every row:** while something plays, the mini-player's picture steps aside on Settings, so the list runs the full height of the screen; what plays carries on and Now Playing stays in the header.
+- **Every category along the top of Live TV:** moving right along the category words reaches every category, not only the first few.
+- **One category panel:** Live TV and the TV Guide choose categories from the same panel beside the menu: it opens on the category you're in, All Channels stays at the top, the page behind follows as you rest on a category, OK picks it, and Left or Back closes it. On Movies and Series the grid follows the category you rest on in the same way.
+- **Easier to read from the sofa:** the smallest words on the TV, such as times, Next lines and counts, are a little larger.
+- **Home sooner:** after a start, Home appears about two seconds sooner on a Fire TV Stick.
+- **The TV Guide's red line shows all the way:** the line marking now runs over the programmes instead of behind them, breaking only around the title of what's on.
+- **Channel numbers from 1:** a category whose numbers ran 2, 3, 4 … now shows 1, 2, 3 ….
+- **Calmer start screens:** the start and loading screens are a flat dark background with the app's icon; the status line is in the normal font, with the bar under it, and the footer lines up.
+- **Search by Voice:** on Google TV a mic button beside Search's field fills it with what you say; on Fire TV, Search reminds you once to hold the remote's mic button.
+
+### Send to TV
+- **A web address in the TV's code:** the QR code on Send from ElBee Player on your phone or Mac is now an address on the ElBee site. With the app, it opens straight in ElBee Player; without it, a page says what to do. Phones and TVs from before this version still understand each other.
+- **Listening the whole time:** while Add Your Playlist is open on the TV, it listens for a phone or Mac sending a playlist, whichever way in you're looking at.
+
+### Updates
+- **A check at every start:** the app also looks for a new version each time it opens, at most once an hour, as well as once a day while it stays open.
+- **Google Play:** on the Google Play version, a new version downloads in the background and installs the next time you open the app.
+- **What's New:** the first time the app opens after an update, it shows what changed, with every version you skipped since you last opened it; it's also in Settings › General › About.
+
+### Languages
+- **Only this one:** in Show Content In, choosing a language while All Languages is on chooses just that language (with Other, for anything without a language tag); the dialog says so, and Done and All Languages stay in view at the top.
+- **Applies at once:** every choice is saved as you make it and the setting shows it straight away. Narrowing your languages applies from what is already downloaded; only adding languages downloads the playlist again.
+
+### Phone
+- **Page tops that match:** on Movies and Series the page's colour runs up behind the top bar with no edge, Live TV and the TV Guide have a gentle wash to match, and the line under the bar that repeated the playlist is gone.
+- **Search by Voice:** Search has a mic button where the phone can recognise speech.
+- **The week's fixtures and Watch On:** the same as on the TV.
+- **Languages:** the same Show Content In rules as on the TV.
+
 ## v0.3.20.2: Receive on Your Phone (27 November 2026)
 This update lets your phone receive a playlist sent from another device.
 
@@ -49,7 +106,7 @@ This update puts the biggest games in Home's sport row, shows which playlist you
 ### Fixed
 - **A dropped connection moves on to a backup:** a main server that takes the connection and then drops it part-way through loading now counts as not responding, so your backup addresses are tried.
 - **Sending from your phone survives being stopped:** if Android closes ElBee Player while you're away copying a password, the new details you were sending, and whether to save them on the phone, come back. The password, and any address that carries one, is typed again.
-- **French-Canadian and Latin channels in the right language:** a category tagged for Canada whose name says it's Québécois is now French only, not English too, and a channel whose name says LATIN counts as Spanish.
+- **French-Canadian and Latin channels in the right language:** a category tagged for Canada whose name says it's Québécois, or that ends in FR, is now French only, not English too; a channel whose name says LATIN, or a category that says LATIN or UKRAINE under another country's tag, counts as Spanish or Ukrainian.
 - **Semi-finals in Portuguese** count as big games, a team called Derby no longer makes a match a derby, and a race's Final Practice or Final Qualifying is no final.
 
 ## v0.3.19: Backup Addresses That Take Over (26 November 2026)
@@ -320,7 +377,7 @@ This update fixes what got in the way after the new look: the small picture no l
 - Posters and the background glow appear as soon as you open a category in Movies or Series, without scrolling first.
 - In the full-screen TV player, Back hides the controls first; press it again to leave full screen.
 - TV Settings show one line per setting, so you scroll far less; what a setting does shows at the foot of the screen.
-- Tonight and On Now on Home find your channels again when your country is the United Kingdom or the United States.
+- Tonight and On Now on Home find your own country's channels again.
 
 ### Fixed
 - **Room for the small picture (TV):** while something plays in the corner, Home, Recently Added, Movies, Series, Search and film and series pages end short of it, so it covers no posters, words or rows. Movies and Series show three posters across beside it, at the same size, and five again when it closes.
@@ -422,7 +479,7 @@ This update tidies the app's opening on newer phones, says why a refresh failed,
 - **TV Settings:** Appearance is gone from the TV, whose look is always dark; phones keep it.
 
 ## v0.3.4: Your country first (20 November 2026)
-You can now choose a country whose categories come first everywhere, such as UK before other countries.
+You can now choose a country whose categories come first everywhere, ahead of every other country's.
 
 ### In short
 - Settings › Playlists › Country First puts the country you choose at the top of Live TV, the TV Guide, Movies, Series and Catch-Up.
