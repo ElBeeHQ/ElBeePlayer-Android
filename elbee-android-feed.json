@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 36,
+      "versionName": "0.3.22",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.3.22/ElBeePlayer-0.3.22.apk",
+      "apkSize": 12870573,
+      "apkSha256": "615d2111c384e459b8c02ae73f67433dab1b6dc1fd410f39b240b4ed2efa8fa6",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "This update shows Home as soon as the app opens, scrolls it more smoothly on a TV, keeps your category locks in step with your provider, and makes backup addresses more dependable.\n\n- Home appears straight away when the app opens: on a Fire TV Stick about five seconds sooner than before, on a phone in well under half a second.\n- Locked categories stay locked when your provider renames or renumbers them, and Settings tells you if a lock no longer matches a category.\n- A combined category's channel count no longer counts the same channel twice.\n- Home scrolls more smoothly on a Fire TV Stick, and the app does much less work in the background while you browse.\n- The sport row shows as soon as Home opens, instead of up to a minute later on a large playlist, and puts your own country's sports channels first.\n- Playlists with backup addresses play more reliably when a server answers with an error.",
+      "published": "2026-11-30"
+    },
+    {
       "versionCode": 35,
       "versionName": "0.3.21",
       "minSdk": 28,

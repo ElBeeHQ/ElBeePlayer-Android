@@ -10,6 +10,39 @@ whether to update: 3 to 6 bullets, each a whole sentence in everyday words sayin
 Bullet names in the other sections say what changed ("A page for every film"), not just where ("Film page").
 Scripts/publish-release.sh reads it, and scripts/release_notes.py refuses an entry with no "### In short". -->
 
+## v0.3.22: Home at Once (30 November 2026)
+This update shows Home as soon as the app opens, scrolls it more smoothly on a TV, keeps your category locks in step with your provider, and makes backup addresses more dependable.
+
+### In short
+- Home appears straight away when the app opens: on a Fire TV Stick about five seconds sooner than before, on a phone in well under half a second.
+- Locked categories stay locked when your provider renames or renumbers them, and Settings tells you if a lock no longer matches a category.
+- A combined category's channel count no longer counts the same channel twice.
+- Home scrolls more smoothly on a Fire TV Stick, and the app does much less work in the background while you browse.
+- The sport row shows as soon as Home opens, instead of up to a minute later on a large playlist, and puts your own country's sports channels first.
+- Playlists with backup addresses play more reliably when a server answers with an error.
+
+### Home
+- **Home at once:** when the app opens on Home, the Home you last saw for that playlist shows straight away, while your account is checked in the background. On Now and the sport row join it once the check has passed. If the check fails (the account has expired, been turned off or can't be reached), the playlist list shows the reason as before, and the saved Home is removed. A playlist whose expiry date has passed never shows it.
+- **Until the check is done:** playing something or opening a title waits for it, and other pages say "Loading your library…".
+- **Smoother scrolling (TV):** the cards of the row you're moving to are made ahead, and the sport row is worked out only when the guide or the names in it change, not every 30 seconds.
+- **The sport row at once:** the matches the sport row last showed come back with Home when the app opens, while they're still on, until the channels' listings arrive. Each programme title is read once when the row is worked out.
+- **Faster start:** the app ships with a start-up profile, so its first screens are ready sooner after an install or update.
+- **Your country's channels first:** feeds made for viewers in another country, which a provider sometimes files under yours, now come after your country's own sports channels, and a match on both plays on your country's channel, with the other under Watch On.
+- **Clock-change days:** on the days the clocks go forward or back, the sport row's day ends at that day's own midnight, not an hour either side.
+- **Header on phones:** after a refresh that leaves Home without a banner, the header's shading no longer jumps.
+
+### Parental Controls
+- **Locks follow their categories:** each lock remembers its category's name, so when the provider changes a category's number, the lock moves to the category of the same name. A lock never loosens: if no single category matches, it stays, and Locked Categories says "Check your locked categories: some no longer match a category."
+
+### Live TV
+- **Counts in combined categories:** with Combine Duplicate Categories and Combine Channel Versions both on, a channel with versions in two of a category's parts is counted once.
+
+### Backup addresses
+- **A server error tries the other format first:** when a server answers a stream with an error before it has played, the same server's other stream format is tried before moving to a backup.
+- **A removed backup:** if the address that answered is no longer one of the playlist's, the session goes back to the main address, and editing a playlist's backups signs in again.
+- **Following a quiet refresh:** when a background refresh signs in at another of the playlist's addresses, the session and the "Answered by" line follow it at once.
+- **Saved form state (phone):** backup addresses that carry a login are no longer kept in the form's saved state.
+
 ## v0.3.21: Sharper on the Big Screen (29 November 2026)
 This update tidies the TV's Home, Settings and Live TV, makes choosing your languages quick, and adds voice search.
 
@@ -26,7 +59,7 @@ This update tidies the TV's Home, Settings and Live TV, makes choosing your lang
 ### Sport on Home
 - **Fixtures, not programmes:** a card is a match ("Team v Team") or a named live session (a race, qualifying, a golf round, a day of a cricket match, a fight card). Highlights, repeats, classics, previews, magazines, news, studio shows and titles that only say Live are left out.
 - **One card per fixture:** the same match on several channels or feeds (HD, 4K, backups) is one card on the best feed, saying how many other channels carry it. Women's and men's matches stay apart.
-- **The competition beside the sport** when the guide names it, and the kick-off in your local time; a fixture whose guide time disagrees with the kick-off its title gives with a time zone (UK, Central European, US, Australian Eastern, India) isn't shown.
+- **The competition beside the sport** when the guide names it, and the kick-off in your local time; a fixture whose guide time disagrees with the kick-off its title gives with a time zone isn't shown.
 - **Rugby league and rugby union** are told apart, and American football is never Football.
 - **Your country first:** your own country's channels lead, then what's on now and what starts soonest.
 - **Today, not This Afternoon:** the row's heading never names a part of the day still to come; early in the day it says Today.
