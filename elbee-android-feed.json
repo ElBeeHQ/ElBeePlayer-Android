@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 37,
+      "versionName": "0.3.23",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.3.23/ElBeePlayer-0.3.23.apk",
+      "apkSize": 12870573,
+      "apkSha256": "d3be7756144ce74ee510cd2fcb7004246d353a2c0842203b709b1546688fc0a5",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "This update makes updating from Google Play finish in one go, and keeps live games in the sport row on Home.\n\n- If you have ElBee Player from Google Play, choosing Update now shows the download, installs it and opens the app again on the new version.\n- If you leave an update half way, it carries on the next time you come back to the app.\n- Where Google Play can only download in the background, the app says \"Downloading update…\" and then \"Update ready\" with a Restart button, and never interrupts something you're watching.\n- The sport row on Home puts your country's games first, games on now before later ones, and keeps a match you watched on another channel.",
+      "published": "2026-12-01"
+    },
+    {
       "versionCode": 36,
       "versionName": "0.3.22",
       "minSdk": 28,

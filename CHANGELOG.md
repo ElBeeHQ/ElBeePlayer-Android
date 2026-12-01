@@ -10,6 +10,24 @@ whether to update: 3 to 6 bullets, each a whole sentence in everyday words sayin
 Bullet names in the other sections say what changed ("A page for every film"), not just where ("Film page").
 Scripts/publish-release.sh reads it, and scripts/release_notes.py refuses an entry with no "### In short". -->
 
+## v0.3.23: Updates That Finish (1 December 2026)
+This update makes updating from Google Play finish in one go, and keeps live games in the sport row on Home.
+
+### In short
+- If you have ElBee Player from Google Play, choosing Update now shows the download, installs it and opens the app again on the new version.
+- If you leave an update half way, it carries on the next time you come back to the app.
+- Where Google Play can only download in the background, the app says "Downloading update…" and then "Update ready" with a Restart button, and never interrupts something you're watching.
+- The sport row on Home puts your country's games first, games on now before later ones, and keeps a match you watched on another channel.
+
+### Updates
+- **Updates from Google Play finish:** Update on Google Play's update screen downloads, installs and reopens the app on the new version, instead of downloading quietly and installing only the next time the app was opened. Close Google Play's update screen and it isn't offered again until the app is next opened.
+- **Update ready:** where only a background download is possible, a message shows while it downloads, then Update ready with Restart and Not Now (a snackbar on a phone, a card on a TV). It waits while something plays. The version from the releases page keeps its own updater, unchanged.
+- **Your last channel waits:** with Resume Last Channel on, the channel starts only once Google Play has checked for an update, and never behind Google Play's update screen.
+
+### Home
+- **A match you watched keeps its place:** a match on several channels is ranked by the best of them, so watching it on a later channel no longer drops it from the sport row.
+- **Your country first, then live games:** your country's games come first in the sport row. Within your country's games, and within other countries' games, those on now come before those still to come.
+
 ## v0.3.22: Home at Once (30 November 2026)
 This update shows Home as soon as the app opens, scrolls it more smoothly on a TV, keeps your category locks in step with your provider, and makes backup addresses more dependable.
 
