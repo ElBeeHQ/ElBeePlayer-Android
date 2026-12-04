@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 38,
+      "versionName": "0.3.24",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.3.24/ElBeePlayer-0.3.24.apk",
+      "apkSize": 13169581,
+      "apkSha256": "ed6acc5dc91f75f1fda12a66d59bb887dfbad9953c54b32fffdd901b654b886f",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "This update keeps you watching when a channel stops at your provider's end, tells you in plain words what's happening, makes adding a playlist simpler and asks for your provider's backup addresses, lets you follow teams in the sport row and choose between a channel's feeds, starts films in your language, and puts catch-up times right.\n\n- When a live channel stops at your provider's end, ElBee Player notices within about ten seconds and moves to another feed or one of your backup addresses, keeping the last picture on screen instead of going black, and says what it's doing.\n- Adding a playlist is simpler: choose how your provider sent your details, fill in one short form, and add their backup addresses, which keep channels playing if one address stops working.\n- Follow a team or a competition from a sport card's options, or in Settings › Live TV, and its matches come first in the sport row on Home.\n- A channel that comes in several feeds (HD, 4K, a backup) lets you pick one from the player or the Live TV list, and films and episodes start in your language.\n- On a TV, OK now shows the player's controls first and a second OK pauses; Up Next is a small card in the corner, and live channels no longer pause for a moment when an address is slow.\n- Catch-up plays the programme you picked whatever your provider's clock. If you had set Guide Time Offset to make catch-up line up, set it back to None.",
+      "published": "2026-12-04"
+    },
+    {
       "versionCode": 37,
       "versionName": "0.3.23",
       "minSdk": 28,

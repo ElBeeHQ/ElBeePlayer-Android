@@ -10,6 +10,67 @@ whether to update: 3 to 6 bullets, each a whole sentence in everyday words sayin
 Bullet names in the other sections say what changed ("A page for every film"), not just where ("Film page").
 Scripts/publish-release.sh reads it, and scripts/release_notes.py refuses an entry with no "### In short". -->
 
+## v0.3.24: Keep Watching (4 December 2026)
+This update keeps you watching when a channel stops at your provider's end, tells you in plain words what's happening, makes adding a playlist simpler and asks for your provider's backup addresses, lets you follow teams in the sport row and choose between a channel's feeds, starts films in your language, and puts catch-up times right.
+
+### In short
+- When a live channel stops at your provider's end, ElBee Player notices within about ten seconds and moves to another feed or one of your backup addresses, keeping the last picture on screen instead of going black, and says what it's doing.
+- Adding a playlist is simpler: choose how your provider sent your details, fill in one short form, and add their backup addresses, which keep channels playing if one address stops working.
+- Follow a team or a competition from a sport card's options, or in Settings › Live TV, and its matches come first in the sport row on Home.
+- A channel that comes in several feeds (HD, 4K, a backup) lets you pick one from the player or the Live TV list, and films and episodes start in your language.
+- On a TV, OK now shows the player's controls first and a second OK pauses; Up Next is a small card in the corner, and live channels no longer pause for a moment when an address is slow.
+- Catch-up plays the programme you picked whatever your provider's clock. If you had set Guide Time Offset to make catch-up line up, set it back to None.
+
+### When a channel stops
+- **Noticed within seconds:** a live channel that has stopped is noticed after about 8 to 12 seconds with nothing arriving. Short hiccups never do. One reconnect, then it moves on.
+- **Another feed, then your backup addresses:** a channel that doesn't come back moves to its next feed (the best first, backups last), then to your playlist's backup addresses, once round. When it plays again, a note says "Back on." and where it's playing from, the Feed button shows the feed playing so you can go back, and the next time you open the channel it starts on your usual feed.
+- **The picture stays:** during a move the last picture stays on screen, dimmed, until the next one arrives, then fades across. The sound fades out rather than cutting off.
+- **In plain words:** after a few seconds of waiting, the player says what it's doing: reconnecting, trying another feed from your provider, or trying your provider's backup address (1 of 2). Short hiccups stay silent, and Back and channel up and down still work meanwhile. Catch-up and films use the same words and carry on from where they were. TalkBack reads each line once.
+- **When nothing answers:** if no feed or address answers, the player says the channel isn't coming through from your provider right now, with Try Again and Other Channels (Back, for a film or an episode). With no backup addresses it suggests adding them, with a button that opens Edit Playlist.
+- **What just stopped goes last:** an address or feed that has just stopped is tried last on the next channels you open, for ten minutes.
+- **Backups ready in advance:** once a playlist opens, its backup addresses are looked up in advance, so a move to one starts sooner. Nothing is played or signed in to.
+- **M3U backups while you watch:** with a backup link on an M3U playlist, a channel from the playlist's own address moves to the backup if it stops answering, before or during playback, as a Server Sign-In playlist's does.
+
+### Backup addresses
+- **Asked for on Add and Edit Playlist:** a section headed "Backup addresses (recommended)" says what they're for, with one empty field and Add Another (five at most). It's optional: Sign In never waits on it. M3U playlists say "backup links".
+- **A reminder after first sign-in:** a playlist signed in with no backup addresses asks once, "Did your provider give you any backup addresses?", with Add Them and Not Now. After Not Now it doesn't ask again for that playlist.
+- **On the playlist card:** in Settings › Playlists, a playlist with none says "No backup addresses", with Add.
+
+### Adding a playlist
+- **A clearer Add Playlist:** it starts by asking how your provider sent your details: "A username, password and address" or "One long link", with sending them from your phone or computer and trying the demo set apart below. Each then has one short form in order (address, username, password, backup addresses, a name), and a long link pasted with “Paste it here” under the address fills in the rest. When something's not right it says so in plain words. TV and phone.
+
+### Sport
+- **Teams and competitions you follow:** hold OK (TV) or long-press (phone) on a sport card or a fixture to follow either team or the competition, or type them in Settings › Live TV › Followed Teams and Competitions. Their matches come first in the sport row, and their cards say Followed. What you follow stays on this device.
+- **More of your sports channels:** the sport row reads every sports category of your country, your favourite channels whatever their category, and a sports channel with no guide link finds its guide by its name.
+- **A guide's wrong clock:** when a country's sports listings are clearly an hour or half an hour out, the sport row and the fixtures page move them back into place. The TV Guide itself is never changed.
+- **There at once:** the sport row is part of Home from the first moment, showing what it last showed (games that have ended left out) while it checks for anything new, instead of appearing a moment later and moving the page down. The fixtures page likewise opens on its last list.
+- **Lighter on your provider:** sports guides are asked for one channel at a time and kept between visits, and the bigger guide downloads wait for a moment when nothing is playing and the connection isn't metered.
+
+### Player
+- **OK shows the controls first (TV):** with the controls hidden, OK only brings them up, on Play/Pause, so a second OK pauses. Holding OK no longer pauses either. While Up Next shows, OK still plays the next episode, and on a live channel holding OK still opens the channel list. Left and right still skip. This works the same for live channels, films, episodes and catch-up.
+- **Play/Pause pauses at once (TV):** the remote's Play/Pause button pauses or plays straight away even when the controls are hidden. Before, the first press only brought the controls up.
+- **Choose a feed:** on a channel that comes in several feeds, a Feed button beside Subtitles and Audio shows the one playing ("HD") and lists them all, backups marked; choosing one switches at once. In Live TV, hold OK (TV) or long-press (phone) on a row that says "2 feeds" for the same list; a hint says so the first time. Your choice is remembered for that channel on this device (Reset Category Choices clears it).
+- **A smaller Up Next:** the card is now one line in the bottom-right corner ("Up Next · S1 E2", a countdown, Play Now and a close), about a quarter of its old size, so the credits stay visible. On a TV, Play Now has the focus and Back closes the card without leaving the player. Closing it in the last minute stops the next episode starting by itself.
+- **No more short pauses on live channels:** when your provider was slow to send part of a channel, the player sometimes restarted it while the picture still had plenty to play, a brief freeze about once a minute. It now restarts only when the picture has really stopped, and a small jump in a channel's sound timing no longer restarts it either. After a wait it gathers a little more before playing on.
+- **Audio in your language:** with Audio Language left at Stream Default, a film, episode or channel with several audio tracks starts with the track in your preferred country's language, then in one of the languages you show content in, and only otherwise with its own choice. An Audio Language you've chosen still comes first.
+
+### Catch-Up and guide times
+- **Catch-Up by your provider's own clock:** catch-up now works out your provider's clock from the guide itself, for each of your playlist's addresses, and follows its summer and winter time. Before, catch-up could play the programme an hour or more either side of the one you picked. Until the clock is known, catch-up waits rather than guessing.
+- **Programme times from their exact moment:** where the provider gives a programme's exact start and end, those are used, so a guide written in another time zone no longer shows times out by an hour.
+- **More guide files read right:** a downloaded guide's times are now read however their time zone is written, and a time zone that can't be right leaves that programme out instead of moving it.
+- **Kick-off times in sport titles:** a time given with a standard time-zone name is read as that zone all year; a place's time follows its summer time. Abbreviations that mean different places are used only where your country settles which.
+- **Guide Time Offset:** if you had set it only to make catch-up play the right programme, set it back to None, or programmes will be out by that many hours.
+
+### Live TV
+- **"+1" feeds show their own times:** on a channel that comes with a "+1" (or "+2") feed, picking that feed shows the main channel's listings an hour (or two) later, unless the "+1" has a guide of its own. Catch-Up and rewinding on it use the "+1" channel's own archive, and its Catch-Up mark goes by that archive too. A "+1" feed never plays unless you choose it.
+- **The guide of the feed you watch:** when a channel's feeds have different guides, the row, the player and Now Playing show the guide of the feed that plays.
+- **Countries kept apart:** channels with the same name from different countries (a country prefix in front) are always separate rows, also in All Channels and combined categories.
+- **Feeds from every category:** in All Channels and combined categories, a channel's feeds are found in every category it is listed in (locked ones aside), so choosing a feed and "+1" times work there too, and the row counts each feed once.
+
+### TV Guide
+- **Back to the guide at once (TV):** pressing Back from the full-screen player now shows the TV Guide straight away, on the programme you were watching, rather than reading every channel's listings again first. On Recently Watched, the channel you just watched is first.
+- **Up and down keep your place in time:** until you move sideways, moving up or down lands on each channel's programme on now, even one that started before the left edge of the screen. After you move to a later or earlier programme, each channel lands on whatever covers that time, or the closest programme in a gap. Once the programme on now has ended, up and down go on from now again.
+
 ## v0.3.23: Updates That Finish (1 December 2026)
 This update makes updating from Google Play finish in one go, and keeps live games in the sport row on Home.
 
