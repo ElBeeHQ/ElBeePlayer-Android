@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 39,
+      "versionName": "0.3.25",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.3.25/ElBeePlayer-0.3.25.apk",
+      "apkSize": 13181701,
+      "apkSha256": "83507b9bd80b3ff1acd0c8968aeeeba55ca81533a596081031220d5d5e1d41a4",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "This update stops Home freezing on large playlists, makes the sport row quicker and better at finding your own country's channels, puts live times right, lets you scroll What's New on a TV and shows 0.3.24's notes again, draws the TV Guide's now line over the programmes, lets you choose a backup channel, and gives the app a cleaner look.\n\n- Home no longer freezes on large playlists, and the sport row shows its cards sooner, starting with your own country's sports channels.\n- Live TV, the player and the TV Guide show the right times for what's on, whatever your provider's clock, and follow your device when its time zone or clock changes.\n- On a TV, What's New and the update prompt scroll with Up and Down. If you last saw 0.3.24, its notes show again below this update's, on a phone, tablet or TV.\n- You can choose a backup channel for any channel in Live TV, played if the channel stops while you watch and none of its feeds or backup addresses come through.\n- Search shows a channel once with its feeds, and the TV Guide's red line for now runs over the programmes.\n- A cleaner look: one clear system font, one set of rounder icons, one style of button, bigger channel logos and a calmer amber Play button.",
+      "published": "2026-12-04"
+    },
+    {
       "versionCode": 38,
       "versionName": "0.3.24",
       "minSdk": 28,

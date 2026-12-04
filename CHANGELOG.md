@@ -10,6 +10,53 @@ whether to update: 3 to 6 bullets, each a whole sentence in everyday words sayin
 Bullet names in the other sections say what changed ("A page for every film"), not just where ("Film page").
 Scripts/publish-release.sh reads it, and scripts/release_notes.py refuses an entry with no "### In short". -->
 
+## v0.3.25: All Together (4 December 2026)
+This update stops Home freezing on large playlists, makes the sport row quicker and better at finding your own country's channels, puts live times right, lets you scroll What's New on a TV and shows 0.3.24's notes again, draws the TV Guide's now line over the programmes, lets you choose a backup channel, and gives the app a cleaner look.
+
+### In short
+- Home no longer freezes on large playlists, and the sport row shows its cards sooner, starting with your own country's sports channels.
+- Live TV, the player and the TV Guide show the right times for what's on, whatever your provider's clock, and follow your device when its time zone or clock changes.
+- On a TV, What's New and the update prompt scroll with Up and Down. If you last saw 0.3.24, its notes show again below this update's, on a phone, tablet or TV.
+- You can choose a backup channel for any channel in Live TV, played if the channel stops while you watch and none of its feeds or backup addresses come through.
+- Search shows a channel once with its feeds, and the TV Guide's red line for now runs over the programmes.
+- A cleaner look: one clear system font, one set of rounder icons, one style of button, bigger channel logos and a calmer amber Play button.
+
+### Home and the sport row
+- **Home stays smooth on large playlists:** the sport row picks its events away from the screen's own work, so scrolling Home while it loads no longer freezes it.
+- **A quicker start:** at launch the logo shows sooner, and Home follows in its own moment instead of the screen staying blank while it's laid out; opening your playlist no longer waits for that first picture.
+- **Your country's sports channels first:** the sport row leads with your own country's sports channels, however your provider labels its sports categories, and a match plays on your country's own copy of a channel.
+- **Sport cards sooner:** the sport row reads far less of the guide and does much less work, so its cards appear within seconds on large playlists, and a relaunch keeps showing the last row while it refreshes (from the second launch after this update, and not after you change Preferred Country). Sports lists whose names end with two country codes, or with a two-letter word that is also a country code, are no longer taken for one country and dropped.
+
+### Live TV and times
+- **Times that are right:** a guide that gives only local times is read with your provider's clock as learnt from its own answers, as catch-up is, so what's on now and next, the player, Now Playing and the TV Guide agree.
+- **Your clock, your zone:** changing the device's time zone or clock redraws the times in lists and rows at once, the TV Guide's now line follows within half a minute and its half-hour marks when you next open it; the small corrections of network time are ignored; the phone TV Guide moves on at midnight; in a zone a part-hour from UTC the TV Guide's half-hour marks fall on your own hours and half hours.
+- **Reminders keep up:** changing Guide Time Offset moves your reminders with their programmes, so the guide still shows them as set and OK still cancels them.
+- **A backup channel you choose:** in Live TV, hold OK or Menu on a TV, or long-press on a phone, then Choose Backup Channel… to pick another channel from your playlist or give a link. If a channel you're watching stops, or starts answering "not found" or "forbidden", and none of its feeds or your provider's backup addresses come through, it switches to your backup once and says "Switched to backup channel". A channel that doesn't open at all shows the usual message instead. The list never offers the channel itself, and the menu says when a backup is no longer in your playlist. The channel's name and guide stay on screen. A backup in a locked category is skipped while the lock is on. Backup channels are kept per playlist on this device; Reset Category Choices clears them.
+- **Fewer requests while you watch:** while a channel plays, full screen or in the mini-player, format badges and the sport row's guide updates wait until it stops, even those already queued when you pressed play, so far fewer requests go to your provider beside the stream.
+- **Feeds in the row's menu:** on a TV, holding OK on any Live TV row opens its menu, with Watch On first for a channel with several feeds.
+
+### Search
+- **One card per channel:** a channel that comes in several feeds is one result with "2 feeds", as in Live TV.
+- **Searches catch up:** a search typed while your playlist loads runs again when it's ready, instead of staying on No Results.
+
+### TV Guide and What's New
+- **The now line over the programmes:** the TV Guide's red line for the time now is one unbroken line from the dot on the ruler to the last channel, drawn over the programmes and their titles.
+- **Notes that scroll on TV:** the update prompt's What's New and the What's New shown after an update move with Up and Down whichever button has focus; "Up and Down scroll." shows under notes longer than the box.
+- **0.3.24 again:** if you last saw 0.3.24, What's New shows its notes again below this update's, on a phone, tablet or TV, because they couldn't be scrolled on a TV.
+- **A clean start is a clean start:** clearing the app's data now behaves as a new install, with no What's New.
+
+### A cleaner look
+- **One font:** every title, number and time is set in your device's own font, with weight and spacing doing the work the old display face did. Titles in Greek, Cyrillic and other scripts no longer change font halfway through, and times and channel numbers line up.
+- **One set of icons:** rounder, lighter icons in five sizes, outlined at rest and filled when something is on: a favourite, a reminder, subtitles, and on a TV the page you're on in the side menu.
+- **One style of button:** the same height, corners and weight of words on every button, with the icon the same distance from its words.
+- **A calmer Play:** on a TV, Play is a softer amber until it has focus, then full amber with a light edge, so a focused button beside it stands out. The player's Play/Pause follows the same rule.
+- **Bigger channel logos:** Live TV's and the TV Guide's logos are larger on a TV, and the phone TV Guide's are too.
+- **Even spacing:** spacing on every page follows one grid.
+- **Light Home's title:** "Home" over the banner picture is light, so it reads in Light as in Dark.
+
+### Setup
+- **Straight to your details:** Hello's Get Started leads to "How did your provider send your details?", the same first step as Add Playlist.
+
 ## v0.3.24: Keep Watching (4 December 2026)
 This update keeps you watching when a channel stops at your provider's end, tells you in plain words what's happening, makes adding a playlist simpler and asks for your provider's backup addresses, lets you follow teams in the sport row and choose between a channel's feeds, starts films in your language, and puts catch-up times right.
 
