@@ -100,15 +100,15 @@ licence texts after it, in Settings › General › About › Third-Party Notice
   (`elbeehq_wordmark_on_dark.xml`, `elbeehq_wordmark_on_light.xml`). The font itself is not included, and no text in the
   app is set in it.
 
-## Google Play In-App Updates 2.1.0 and Google Play services (Play build only)
+## Google Play In-App Updates 2.1.0, In-App Review 2.0.2 and Google Play services (Play build only)
 
 - Only in ElBee Player from Google Play; the direct download (the APK on GitHub and elbeehq.com) doesn't include them.
-- `com.google.android.play:app-update`, `app-update-ktx` and `core-common`:
+- `com.google.android.play:app-update`, `app-update-ktx`, `core-common`, `review` and `review-ktx`:
   **Play Core Software Development Kit Terms of Service**, Copyright Google LLC.
   https://developer.android.com/guide/playcore/license
 - `com.google.android.gms:play-services-basement` and `play-services-tasks`, which they need:
   **Android Software Development Kit License**, Copyright Google LLC. https://developer.android.com/studio/terms
-- Used only to offer an update from Google Play when one is available. Unmodified, fetched from Google's Maven repository.
+- Used only to offer an update from Google Play when one is available, and to ask for a rating through Google Play's own review card. Unmodified, fetched from Google's Maven repository.
 
 ## Trademarks
 

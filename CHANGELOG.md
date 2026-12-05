@@ -10,6 +10,75 @@ whether to update: 3 to 6 bullets, each a whole sentence in everyday words sayin
 Bullet names in the other sections say what changed ("A page for every film"), not just where ("Film page").
 Scripts/publish-release.sh reads it, and scripts/release_notes.py refuses an entry with no "### In short". -->
 
+## v0.3.26: Back to What Plays (5 December 2026)
+This update adds Check Connection for when channels won't play, takes you back to what's playing in one press on a TV, makes signing in and editing a playlist simpler, adds Network Buffer and Stream Format for unsteady connections, switches your TV to the right frame rate and keeps playing, and brings first-run tips, an Up Later row and a kick-off countdown to Home.
+
+### In short
+- If channels won't play, Check Connection in Settings › Playlists shows step by step whether your device, your provider's addresses and your sign-in are working, and what to do about the first thing that fails.
+- On a TV, the side menu starts with what's playing, and one press of OK takes it back to full screen.
+- Signing in is easier: details pasted from an email are cleaned up, and a refused sign-in says why. On a TV, Edit Playlist shows just the basics, with the rest under More Options.
+- Two new settings, Network Buffer and Stream Format, help when channels are slow to start or stutter. With Match Frame Rate on, the TV switches to the right rate for each channel and the channel keeps playing.
+- Home has a new Up Later row for your favourite channels, sport cards count down to kick-off, and each channel shows once.
+- If your guide looks a whole hour out, Live TV and the TV Guide offer to set Guide Time Offset; it is never changed without you.
+
+### Back to what plays
+- **Now Playing in the menu (TV):** while something plays, the side menu starts with Now Playing, named after the channel or title, and one press of OK opens it full screen. A short line under the small picture, on a solid backing so it reads over the page, says so for a few seconds each time it appears or you come back to Home. A one-time tip explains it the first time, and the line follows once the tip closes. Play/Pause and Pause on the remote still pause, with the menu open too; with the menu open, Play takes you to what's playing.
+- **Open player (phone):** the Now Playing bar ends in an open arrow, and TalkBack says "Open player". A tap opens the player from Home, TV Guide, Search and Settings.
+
+### Signing in
+- **Pasting your details works:** spaces, line breaks and invisible characters that come with a username, password or address copied from an email or a message are removed before signing in, on Add, Edit and a playlist sent from your phone, and from a pasted TV guide link. Spaces inside a password are kept.
+- **A refused sign-in says why:** "The username or password wasn't accepted" now shows only when your provider says so. When your provider refuses the connection, sends a web page or sends nothing, the message says that, with your provider's own words when it gives some. For a saved playlist it points to Check Connection; while you're adding one, it asks you to check the address and try again. An account that has ended, is turned off or has every connection in use says so.
+
+### A calmer Edit Playlist (TV)
+- **Edit Playlist shows only the basics:** the address, username and password (with Show) and the playlist's name, then Save as the one amber button with More Options beside it. Back is the only way to cancel, and nothing scrolls.
+- **More Options:** one page of rows, each with a line and its current value: Backup Addresses, Use Another Guide, Paste a Full Link, Use an M3U Link Instead, Stream Format and Clear Channel Matches. Back keeps what you typed.
+- **Add Playlist's server form looks the same:** the basics, Sign In and More Options.
+
+### Stream Format
+- **Stream Format (Server Sign-In):** Edit Playlist has a new Stream Format row: Automatic (recommended, as before), HLS (.m3u8) or MPEG-TS (.ts). If channels are slow to start or stutter, try the other format; the other one is still tried if your choice doesn't play. It applies to the main and backup addresses from the next channel you open, and each playlist keeps its own. M3U playlists don't show it.
+
+### Check Connection
+- **Check Connection:** a test that shows, with a tick or a cross for each step, whether your device is online, your provider's main and backup addresses answer, your sign-in works (account status, expiry, connections in use) and, for one channel, what your provider answers, with one line saying what to do about the first thing that fails. Start it from Settings › Playlists, or from "Why Isn’t This Playing?" when a channel doesn't play. Copy Result gives text with no password, username or full address (on TV it shows the text too). It checks all your provider's addresses at once, contacts only those addresses, never opens a second stream while something is playing, and stops straight away when you press Back.
+
+### Playback
+- **Network Buffer:** Settings › Playback › Player has a new Network Buffer, from 1.0 to 5.0 seconds in half-second steps (1.5 s as before). More is steadier on a slow connection but starts later. On a TV, Left and Right change it. It applies from the next channel you open; what is playing is not interrupted. A live channel may start sooner than the chosen buffer.
+- **A channel that won't play no longer shows the last one:** when a channel fails before it starts, its message now shows over a black picture instead of the previous channel's last frame.
+- **Smoother switching to the stream's frame rate (TV):** with Match Frame Rate on, the TV now waits until a channel has played for a few seconds before switching, so flicking through channels no longer blanks the screen. A new choice under it, When to Switch, can limit it to switches the TV makes without going black (Android 11 and later).
+- **The right frame rate for channels that don't state theirs (TV):** the rate is now read from the last two seconds of the picture itself and taken only when it is a standard one (24, 25, 30, 50 or 60 and their TV twins), so moving the picture to full screen, leaving the app or changing channel no longer leads to a wrong mode such as 48 Hz for a 50 frames-a-second channel.
+- **Keeps playing when the TV switches frame rate:** on some TVs the switch briefly cut the sound link, and the channel paused as if headphones had been pulled out, or because the device itself sent a pause. It now plays straight on.
+- **Channel names stay readable (TV):** on a focused Live TV row with several feeds, the name no longer shrinks to a letter; the "Hold OK to choose a feed" tip gives way first, then the number of feeds.
+
+### Behind the scenes
+- **Why the app closed:** when the app closes by itself (a crash, not responding, or the device running short of memory), it now keeps a note of why on your device. Check Connection's Copy Result adds one line about it, so you can pass it on when asking for help. A crash or "not responding" from the last week is shown before a later routine close by the device. Nothing is sent anywhere.
+
+### Rating
+- **Rate ElBee Player (Google Play build only):** after a few days and a handful of launches, the Google Play build may ask Google Play to show its rating card when you reach Home: never while something plays, not within a minute after it stops, not on the first launch after an update, and at most once in 90 days. Settings › Help and Tips › Rate ElBee Player opens the app's page in Google Play. The build from our website never asks and has no such row.
+
+### Guide Time Offset
+- **An offer when the guide is an hour out:** when matches are listed a whole hour away from the kick-off times their titles write, on every country that has such proof, Live TV and the TV Guide show a one-line offer ("This guide looks an hour late: matches listed at 9 PM kick off at 8 PM. Set Guide Time Offset to −1 hour for all playlists?") with Set and Not Now. It is never applied for you, a half hour is never offered, and Not Now is remembered for that playlist. Set moves Live TV, the TV Guide, Now Playing and reminders together.
+- **A set offset shows:** "Guide −1 h" (or +N) appears beside the Live TV and TV Guide titles on TV, and under them on a phone, while Guide Time Offset isn't 0.
+
+### Sport row and Home
+- **One card per channel:** On Now and the sport row show a channel once, whichever of its versions (4K, HD, SD) the provider lists; "also on N" counts the other channels, and each one's versions are under Watch On.
+- **"Starts in N min":** a sport card for a match starting within 30 minutes says so, counting down each minute.
+- **Up Later:** a new Home row with what's coming on your Favourite Channels in the next three hours, nothing already on. It is hidden when there is nothing, and switched on, moved or off in Settings › Appearance › Home Screen.
+- **Remind Me notification (phone):** a reminder now also arrives as a notification a minute before the programme ("Starting soon on" the channel), with a Watch button that opens the channel. Reopening the app later doesn't open that channel again. The first time you set a reminder, Android 13 and later asks if the app may send notifications; if you say no, the reminder card inside the app is all you get, as on a TV.
+
+### A cleaner look
+- **No capitals on buttons (TV):** the main button of a step (Sign In, Get Started, Start, Next, Got It, Try Again, New Code, They Match, Add Playlist) is written in title case like every other button, instead of capitals.
+
+### Small fixes
+- **Player controls no longer overlap (phone):** in portrait the buttons along the top of the picture could run under the collapse arrow on a narrow phone, with the quality label showing through. They now share one row and fit at any phone width; the quality, which picks the feed, sits beside the channel number under the picture. Where there's no guide, the line under the programme says "Rewind the last hour" instead of "Catch-Up".
+- **Channels start first time on a one-connection provider:** when you open a channel, the app's own background requests already under way (badges and the sport row's guides) are stopped first, so a provider that allows one connection doesn't refuse the channel. They're asked again once it closes.
+- **Search shows more channels:** the channel results hold up to 40 channels, counting a channel with several feeds once; before, a search that matched many feeds of a few channels showed fewer cards than it could.
+- **Search after a title page (TV):** results typed while your library was still loading are searched again when it finishes, even if you opened a film or series from them in the meantime.
+- **Sport row, other countries' tags:** a sports channel tagged for another country in your own list is no longer taken for your country's copy of the same channel.
+- **TV Guide now line:** the red dot and line stop at the channel column's edge instead of reaching a few pixels over it.
+
+### First run and Back
+- **First-run tips:** the first time Home shows, a few short cards point out the side rail (the bottom bar on a phone), the TV Guide, the sport row and how to open options (hold OK on a TV, long-press on a phone). Skip or Next; Back skips. They show once and never over playback. Settings › Help and Tips (About on a phone) shows them again and gives the support address, elbeehq.com/support.
+- **Press Back again to exit:** on Home, the first Back says "Press Back again to exit" for two seconds; a second Back within them leaves the app. On a TV the rail still opens first, and Back from other pages still goes back one level.
+
 ## v0.3.25: All Together (4 December 2026)
 This update stops Home freezing on large playlists, makes the sport row quicker and better at finding your own country's channels, puts live times right, lets you scroll What's New on a TV and shows 0.3.24's notes again, draws the TV Guide's now line over the programmes, lets you choose a backup channel, and gives the app a cleaner look.
 

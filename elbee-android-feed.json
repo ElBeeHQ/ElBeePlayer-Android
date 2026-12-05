@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 40,
+      "versionName": "0.3.26",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.3.26/ElBeePlayer-0.3.26.apk",
+      "apkSize": 13316869,
+      "apkSha256": "6d12319ad85844834b63f3773c61b81b22df561666f1efbd12834b82b09789c2",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "This update adds Check Connection for when channels won't play, takes you back to what's playing in one press on a TV, makes signing in and editing a playlist simpler, adds Network Buffer and Stream Format for unsteady connections, switches your TV to the right frame rate and keeps playing, and brings first-run tips, an Up Later row and a kick-off countdown to Home.\n\n- If channels won't play, Check Connection in Settings › Playlists shows step by step whether your device, your provider's addresses and your sign-in are working, and what to do about the first thing that fails.\n- On a TV, the side menu starts with what's playing, and one press of OK takes it back to full screen.\n- Signing in is easier: details pasted from an email are cleaned up, and a refused sign-in says why. On a TV, Edit Playlist shows just the basics, with the rest under More Options.\n- Two new settings, Network Buffer and Stream Format, help when channels are slow to start or stutter. With Match Frame Rate on, the TV switches to the right rate for each channel and the channel keeps playing.\n- Home has a new Up Later row for your favourite channels, sport cards count down to kick-off, and each channel shows once.\n- If your guide looks a whole hour out, Live TV and the TV Guide offer to set Guide Time Offset; it is never changed without you.",
+      "published": "2026-12-05"
+    },
+    {
       "versionCode": 39,
       "versionName": "0.3.25",
       "minSdk": 28,
