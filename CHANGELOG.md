@@ -10,6 +10,26 @@ whether to update: 3 to 6 bullets, each a whole sentence in everyday words sayin
 Bullet names in the other sections say what changed ("A page for every film"), not just where ("Film page").
 Scripts/publish-release.sh reads it, and scripts/release_notes.py refuses an entry with no "### In short". -->
 
+## v0.3.28: Where the Slowdown Is (6 December 2026)
+This update makes Check Connection say where a slow channel's trouble is, and fixes the player's heart on a channel and the sport fixtures page.
+
+### In short
+- Check Connection now measures how fast a channel arrives against what it needs, and says whether the slow part is your Wi-Fi, the way to your provider, or your provider itself.
+- It shows your Wi-Fi signal and, when a VPN is on, says so, with advice for choosing a VPN server.
+- It can tell when your internet provider may be blocking the server, and says what to do.
+- A new Test My Internet Speed button, pressed only by you, checks your internet on its own and sets it against the channel.
+- The heart in the player now adds a channel to Favourites, so it shows in Home's Favourite Channels.
+
+### Check Connection
+- **Channel speed:** after the channel step, a new Channel speed step reads the channel for up to 10 seconds through the same request (never a second stream) and says whether it keeps up, how fast it arrived against what it needs, and how long the provider took to start it.
+- **Your Wi-Fi:** the Internet step shows how the device is connected and, on Wi-Fi, the signal and link speed. A weak signal or a slow link is named as the slow part. A VPN is noted, with advice when the slowdown is on the way to your provider.
+- **A blocked server:** when the provider's address leads somewhere no public server is, or a web page comes back where your account or the channel should, Check Connection says your internet provider may be blocking the server.
+- **Test My Internet Speed:** a button on the result. It downloads test data from a public speed-test service for up to 10 seconds, only when you press it and never while something plays, then says whether your internet or the way to your provider is the slow part.
+
+### Small fixes
+- **Favourite channels:** the heart in the player did nothing for a channel or radio station. It now adds it to Favourites, and it shows in Home's Favourite Channels.
+- **Sport fixtures:** when the guide changed while the fixtures page or the sport row was reading, the page could briefly say there was nothing on. It now keeps reading until the new guide's answer is in.
+
 ## v0.3.27: Steadier (5 December 2026)
 This update fixes the sport row showing a match that isn't on, keeps Home from ever being blank, leads to Recently Added from Home on a TV, and fixes a handful of small things in the player and settings.
 

@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 42,
+      "versionName": "0.3.28",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.3.28/ElBeePlayer-0.3.28.apk",
+      "apkSize": 13382405,
+      "apkSha256": "fe72aec9e94b1e9954e904c59b2ae5ab59ab51e737a36486edd6ae43f32bc964",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "This update makes Check Connection say where a slow channel's trouble is, and fixes the player's heart on a channel and the sport fixtures page.\n\n- Check Connection now measures how fast a channel arrives against what it needs, and says whether the slow part is your Wi-Fi, the way to your provider, or your provider itself.\n- It shows your Wi-Fi signal and, when a VPN is on, says so, with advice for choosing a VPN server.\n- It can tell when your internet provider may be blocking the server, and says what to do.\n- A new Test My Internet Speed button, pressed only by you, checks your internet on its own and sets it against the channel.\n- The heart in the player now adds a channel to Favourites, so it shows in Home's Favourite Channels.",
+      "published": "2026-12-06"
+    },
+    {
       "versionCode": 41,
       "versionName": "0.3.27",
       "minSdk": 28,
