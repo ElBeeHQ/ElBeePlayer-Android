@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 43,
+      "versionName": "0.3.29",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.3.29/ElBeePlayer-0.3.29.apk",
+      "apkSize": 13382405,
+      "apkSha256": "63eaec8a0a27fdbbc57392e84536c05ae3794f22abfddc1c9fb3da9183435c33",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "This update makes a video play again when you come back to the app, and adds a Video Decoding setting for channels that show a black or green picture.\n\n- Leave the app with a video playing and come back: it now plays again, where you left it, instead of showing a paused or black picture.\n- A live channel picks up at what's on now; a film or an episode carries on from where it was, even after a while away.\n- A video you paused yourself stays paused.\n- A new Video Decoding setting in Settings › Playback can help when a channel shows black or green, or freezes.",
+      "published": "2026-12-06"
+    },
+    {
       "versionCode": 42,
       "versionName": "0.3.28",
       "minSdk": 28,

@@ -10,6 +10,21 @@ whether to update: 3 to 6 bullets, each a whole sentence in everyday words sayin
 Bullet names in the other sections say what changed ("A page for every film"), not just where ("Film page").
 Scripts/publish-release.sh reads it, and scripts/release_notes.py refuses an entry with no "### In short". -->
 
+## v0.3.29: Back Where You Were (6 December 2026)
+This update makes a video play again when you come back to the app, and adds a Video Decoding setting for channels that show a black or green picture.
+
+### In short
+- Leave the app with a video playing and come back: it now plays again, where you left it, instead of showing a paused or black picture.
+- A live channel picks up at what's on now; a film or an episode carries on from where it was, even after a while away.
+- A video you paused yourself stays paused.
+- A new Video Decoding setting in Settings › Playback can help when a channel shows black or green, or freezes.
+
+### Playing again on return
+- **Back where you were:** leaving the app (Home, another app) paused the video, and nothing played it again on return, so it came back paused with no controls. On a Fire TV Stick the picture was black. It now plays again on its own, full screen or in the mini-player: a live channel at what's on now, a film or an episode where it was. After a minute away, when the stream has been closed to free the connection, it opens again in the same place. A video you paused, or one paused by the screen locking, stays paused.
+
+### Settings
+- **Video Decoding:** a new choice in Settings › Playback. Automatic, the default, uses the device's video chip as before. Software decodes on the processor instead, which can help when a channel shows a black or green picture or freezes; it may stutter on HD, and anything it can't play still uses the chip. It applies from the next channel or film you play.
+
 ## v0.3.28: Where the Slowdown Is (6 December 2026)
 This update makes Check Connection say where a slow channel's trouble is, and fixes the player's heart on a channel and the sport fixtures page.
 
