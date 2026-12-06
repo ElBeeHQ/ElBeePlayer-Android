@@ -10,6 +10,25 @@ whether to update: 3 to 6 bullets, each a whole sentence in everyday words sayin
 Bullet names in the other sections say what changed ("A page for every film"), not just where ("Film page").
 Scripts/publish-release.sh reads it, and scripts/release_notes.py refuses an entry with no "### In short". -->
 
+## v0.3.27: Steadier (5 December 2026)
+This update fixes the sport row showing a match that isn't on, keeps Home from ever being blank, leads to Recently Added from Home on a TV, and fixes a handful of small things in the player and settings.
+
+### In short
+- The sport row no longer shows an old match as on now: not when a channel's guide only repeats the match in the channel's name, not when a channel's name gives a kick-off time but no date, and not when its listing gives another day's date.
+- Home is never blank: with only a few channels and no guide it says why, and takes you to Live TV or the TV Guide.
+- On a TV, Home's Recently Added rows now end in See All. On a phone, More Like This now shows for films and series with no genre.
+- On a TV, Back right after opening a channel leaves full screen at once, and Network Buffer's Left and Right behave at the ends.
+
+### Small fixes
+- **Back just after opening a channel on a TV:** Back in the first few seconds only hid the controls. It now leaves full screen at once, unless you brought the controls up yourself.
+- **Pause from the notification on a TV:** pressing Pause on ElBee's own notification just after the picture's frame rate changed could be ignored. It now always pauses.
+- **Network Buffer on a TV:** at the shortest or longest setting, Left or Right now moves on to the next thing (Left opens the menu), and two quick presses both count.
+- **Sport row requests:** a guide request for a sport channel that was stopped just as it began could keep that channel from being asked again until the app restarted.
+- **Home with nothing to show:** a playlist of a few channels with no guide left Home blank. It now says why, and takes you to Live TV or the TV Guide.
+- **More Like This on a phone:** a film or series with no genre now shows More Like This, as it does on a TV.
+- **Recently Added on a TV:** Home's Recently Added Films and Series rows now end in See All, which opens the whole Recently Added page.
+- **Sport row, matches that aren't on:** a channel whose guide just repeats the match in its own name no longer shows that match as on now every day. A channel whose name gives a match with no time, or a kick-off time but no date, only joins a card that another channel's guide, or a name dated today, confirms. A match whose listing or channel name gives another day's date is left out.
+
 ## v0.3.26: Back to What Plays (5 December 2026)
 This update adds Check Connection for when channels won't play, takes you back to what's playing in one press on a TV, makes signing in and editing a playlist simpler, adds Network Buffer and Stream Format for unsteady connections, switches your TV to the right frame rate and keeps playing, and brings first-run tips, an Up Later row and a kick-off countdown to Home.
 

@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 41,
+      "versionName": "0.3.27",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.3.27/ElBeePlayer-0.3.27.apk",
+      "apkSize": 13333253,
+      "apkSha256": "7c3541eb699907339a62deafc727a4419b0a96a5c3d22b8e04ecbd52ea3b80ae",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "This update fixes the sport row showing a match that isn't on, keeps Home from ever being blank, leads to Recently Added from Home on a TV, and fixes a handful of small things in the player and settings.\n\n- The sport row no longer shows an old match as on now: not when a channel's guide only repeats the match in the channel's name, not when a channel's name gives a kick-off time but no date, and not when its listing gives another day's date.\n- Home is never blank: with only a few channels and no guide it says why, and takes you to Live TV or the TV Guide.\n- On a TV, Home's Recently Added rows now end in See All. On a phone, More Like This now shows for films and series with no genre.\n- On a TV, Back right after opening a channel leaves full screen at once, and Network Buffer's Left and Right behave at the ends.",
+      "published": "2026-12-05"
+    },
+    {
       "versionCode": 40,
       "versionName": "0.3.26",
       "minSdk": 28,
