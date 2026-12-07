@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 44,
+      "versionName": "0.4.0",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.4.0/ElBeePlayer-0.4.0.apk",
+      "apkSize": 13882319,
+      "apkSha256": "49ad2cfd2e894f93067f497b4952be368c90f664e8fe0a8cf27c928deb121c5e",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "This update gives ElBee Player a new, warmer look on TVs, phones and tablets, adds pages for Favourites and History, and makes the TV Guide quicker on slower devices.\n\n- Every page has a new look: warm colours, round buttons and an amber highlight that shows clearly where you are.\n- On a TV, Home tells you about whatever you move to, Live TV shows categories, channels and what's on side by side, and the TV Guide opens the programme you're on right where it is.\n- Favourites and History now have pages of their own, and Continue Watching says how much is left, such as \"23 min left\".\n- On a phone, the player is new: one row of controls with Play in the middle, the channel's day under the picture and more from the same category below.\n- Short tips show once, each the first time you reach what it's about; Settings › General › Help shows them again.\n- The TV Guide opens about twice as fast on a slow TV stick, and a new Reduce Motion setting calms the animations.",
+      "published": "2026-12-07"
+    },
+    {
       "versionCode": 43,
       "versionName": "0.3.29",
       "minSdk": 28,

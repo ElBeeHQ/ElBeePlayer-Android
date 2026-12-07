@@ -10,6 +10,58 @@ whether to update: 3 to 6 bullets, each a whole sentence in everyday words sayin
 Bullet names in the other sections say what changed ("A page for every film"), not just where ("Film page").
 Scripts/publish-release.sh reads it, and scripts/release_notes.py refuses an entry with no "### In short". -->
 
+## v0.4.0: Lamplight (7 December 2026)
+This update gives ElBee Player a new, warmer look on TVs, phones and tablets, adds pages for Favourites and History, and makes the TV Guide quicker on slower devices.
+
+### In short
+- Every page has a new look: warm colours, round buttons and an amber highlight that shows clearly where you are.
+- On a TV, Home tells you about whatever you move to, Live TV shows categories, channels and what's on side by side, and the TV Guide opens the programme you're on right where it is.
+- Favourites and History now have pages of their own, and Continue Watching says how much is left, such as "23 min left".
+- On a phone, the player is new: one row of controls with Play in the middle, the channel's day under the picture and more from the same category below.
+- Short tips show once, each the first time you reach what it's about; Settings › General › Help shows them again.
+- The TV Guide opens about twice as fast on a slow TV stick, and a new Reduce Motion setting calms the animations.
+
+### A new look
+- **Lamplight:** every page on both devices takes the new design. Warm dark surfaces (and warm light ones in the Light appearance on phones and tablets), one amber colour for Play, Save, Sign In, switches and progress, round buttons, and cards that take a soft tone from their channel or film. A channel or film with no picture gets a warm tile with its initials instead of a grey box.
+- **Clear focus on a TV:** whatever you're on has an amber edge and lifts slightly, the same on every page, with one focused thing at a time.
+- **Moving between pages:** pages slide or fade into each other, a title page grows out of its poster and shrinks back into it, and the picture grows or shrinks between the player and the mini-player instead of cutting through black.
+- **Bigger numbers read easily:** counts have a thousands separator ("All Films 35,012").
+
+### On a TV
+- **Home describes what you're on:** the top of Home tells you about the card you've moved to, over a soft wash of its colour, with what's on now underneath. Sport shows as fixture cards with the number of matches. Hold OK or Menu on a card to add it to Favourites or remove it. With few channels and no guide, Home offers Go to Live TV and Go to TV Guide instead of staying blank.
+- **Live TV in three columns:** categories, channels, and what's on and later on in the channel's colour, side by side. Categories are grouped under country headings. The channel menu (hold OK or Menu) shows the channel's logo, number and what's on, and can add it to Favourites.
+- **A new TV Guide:** today and the next six days in one strip, a red marker at the current time with an unbroken now line, and the programme you're on opens in place with its details. It opens about twice as fast on a slow TV stick, and a channel whose day didn't load is asked for again, so its earlier programmes and Catch-Up come back.
+- **Radio:** categories in one row with counts, stations four wide, and the station you choose plays in a corner panel.
+- **Movies and Series:** five posters across, and a title page with round buttons and season choices that opens out of the poster you pressed.
+- **Search and Recently Added:** results under clear headings with a Search by Voice button; Recently Added switches between Films and Series and groups them into Today, This Week and Earlier.
+- **Menus and panels:** Subtitles, Audio Track, Feed and Watch On open as a panel at the side; Up Next, the PIN, playback errors and Settings take the new look.
+
+### On a phone or tablet
+- **A new player:** in portrait, the picture sits at the top with one row of controls under it, Play and Pause in the middle, then a row of labelled actions (Favourite, Channels, Subtitles, Audio, Feed, More), the channel's day, and more from the same category. Films and series also play in landscape, always dark, with large controls.
+- **Live TV and Radio:** one switch at the top of Live TV moves between them, with one row of categories and their counts; the playing channel stands out in its own colour.
+- **TV Guide:** joined days, a red marker at the current time, and a programme's times that are never cut short.
+- **Home, Movies and Series:** a new Home card at the top, sport as a timetable of fixtures, and Search Films and Search Series at the top of their pages. Home, Movies and Series are prepared in the background, so a first visit opens straight onto the page.
+- **Search:** one round search box with filters for All, Channels, Radio, Films and Series, each with a count.
+- **Mini-player and sheets:** the mini-player takes the colour of what's playing, and Subtitles, Audio Track, Feed, More and the channel menu open as sheets from the bottom.
+
+### Favourites and History
+- **Favourites:** a page of its own, after Series in the TV's side menu and from the menu at the top or Home's See All on a phone. It shows favourite channels with what's on, then films and series.
+- **History:** opens from See All on Continue Watching. It lists what you watched, with the time in your device's 12- or 24-hour clock, and recently watched channels. On a phone, tap to carry on or remove an item from its menu.
+- **Time left:** Continue Watching, title pages, History and the mini-player say what is left ("23 min left", "1 hr 02 left"), rounded up, never "0 min left".
+
+### Tips
+- **Tips when you need them:** a short tip shows the first time you reach the TV Guide, Live TV, the mini-player or a channel that doesn't answer. The rest of the screen dims while it shows, it appears only once, and never over a playing video. Settings › General › Help › Show Tips Again brings them back.
+
+### Settings
+- **Reduce Motion:** a new choice in Settings › Appearance › Motion. Automatic follows the device; On swaps slides and bounces for gentle fades.
+- **Account ended:** when a provider account has expired or been switched off, a full page says so, with Try Again, Edit… and Remove….
+
+### Small fixes
+- **Back from a film:** the title page's buttons show Resume and Start Over straight away, never Play first, and a film's place is saved as soon as it starts.
+- **Back to a live channel on a Fire TV:** a live channel plays again on return even when the device paused it on the way out; a Pause you pressed just before leaving stays paused.
+- **Search shows what's on:** a channel in the results shows its programme as soon as the guide arrives or the programme changes, instead of "No programme information" until you type again.
+- **Logos:** a channel logo that didn't load is asked for again after a while, and logos fade in with their tile on a slow device.
+
 ## v0.3.29: Back Where You Were (6 December 2026)
 This update makes a video play again when you come back to the app, and adds a Video Decoding setting for channels that show a black or green picture.
 
