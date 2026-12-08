@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 45,
+      "versionName": "0.4.1",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.4.1/ElBeePlayer-0.4.1.apk",
+      "apkSize": 14026183,
+      "apkSha256": "ff029e905b90707ae1f75c4edb78118e9cdae46910fd2264eeea0d53de07983e",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "ElBee Player is easier to get around on TVs, has a new-look TV player and a tidier phone player, and no longer hides titles that don't show a language.\n\n- Improved: on a TV, choosing a page in the side menu goes straight to it\n- Improved: on a TV, your place stays put while you browse categories\n- Improved: on a TV, the player has the new look, with a Favourite button\n- Improved: on a phone, only the picture stays pinned, with a slim Pause bar under it\n- Fixed: choosing your languages no longer hides titles that don't show a language\n- Improved: Search puts your country's channels first and groups copies of a film or series",
+      "published": "2026-12-08"
+    },
+    {
       "versionCode": 44,
       "versionName": "0.4.0",
       "minSdk": 28,
