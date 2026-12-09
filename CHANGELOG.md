@@ -11,6 +11,49 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.4.3: A Steadier Phone Player (9 December 2026)
+
+ElBee Player has a steadier phone player, fixed Search, subtitle and audio names in your language, and a tidier phone app with History and reorderable playlists.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- Fixed: on a phone, Search keeps your place and its keyboard key works
+- Improved: on a phone, the player scrolls steadily and pages open at the top
+- Improved: subtitle and audio names now appear in your language
+- New: History in the TV side menu and the phone's menu
+- New: reorder your playlists, and Settings › Playlists is tidier
+- Fixed: Home's Sports row puts your own country's channels first
+
+### New
+
+- **History on TVs:** History now sits in the side menu right after Favourites, and See All on Continue Watching still opens it.
+- **History on phones:** History is in the ⋮ menu in Home's top bar, with Recently Added, Radio and Favourites.
+- **Reorder Playlists:** with two or more playlists, Settings › Playlists has a Reorder Playlists button; the order is kept and used wherever you choose a playlist.
+
+### Improved
+
+- **Playlists on TVs:** only the open playlist is a full card, and the others are compact rows with Make Active and More.
+- **Playlists on phones:** only the open playlist is expanded, the others sit in one Other Playlists list, and Add Playlist is the one button below.
+- **Search results on phones:** Films and Series show as a grid of three posters across, and All shows each as a row you can scroll sideways, with See All.
+- **The phone player:** a slim bar with Play and Pause stays under the picture as you scroll, and the list below no longer jumps.
+- **Film and episode pages on phones:** every season is shown in full, and the episode that is playing is marked.
+- **Categories on phones:** Movies, Series and Live TV have one tidy row for the category and its count, with TV Guide and Favourites beside it on Live TV.
+- **Playback problems on phones:** a film, episode or channel that can't play gets one clear card with Try Again and Why Isn't This Playing?, over a dimmed picture.
+- **The Home banner on phones:** the foot of the picture is darker, so the title stays clear on bright artwork.
+- **Live TV and the TV Guide on phones:** your first visit opens on channels and programmes without a wait.
+- **Subtitle and audio names:** tracks are named in your device's language, keeping labels such as SDH and Forced, and every track a stream offers is listed.
+- **Versions of a title:** copies that would share a name are told apart by year or by number, and switching between them stays on the same page.
+- **Recently Added Series:** See All on that row now opens the page on Series.
+
+### Fixed
+
+- **Search on phones:** opening a result puts it in front of Search, Back returns to the same results with the cursor at the end, and the keyboard's Search key works.
+- **Pages on phones:** the player's list, History and Search results open at the top, and tapping the tab you are on scrolls back to the top.
+- **Sports row:** channels from your own country come first, including those whose names use short country codes, such as three letters.
+- **Light mode on phones:** the status and navigation bar icons stay dark on the pale pages, and full-screen pages reach the screen's edges.
+
 ## v0.4.2: A Livelier Phone App (9 December 2026)
 
 ElBee Player has livelier buttons, menus and progress bars on phones and tablets, and a more consistent, easier-to-read TV app.

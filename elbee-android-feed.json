@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 47,
+      "versionName": "0.4.3",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.4.3/ElBeePlayer-0.4.3.apk",
+      "apkSize": 14440104,
+      "apkSha256": "a34a178969e16fe3f4b47ddfeb05f9c1a35c138c9c61fa547135250e3b79c4c4",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "ElBee Player has a steadier phone player, fixed Search, subtitle and audio names in your language, and a tidier phone app with History and reorderable playlists.\n\n- Fixed: on a phone, Search keeps your place and its keyboard key works\n- Improved: on a phone, the player scrolls steadily and pages open at the top\n- Improved: subtitle and audio names now appear in your language\n- New: History in the TV side menu and the phone's menu\n- New: reorder your playlists, and Settings › Playlists is tidier\n- Fixed: Home's Sports row puts your own country's channels first",
+      "published": "2026-12-09"
+    },
+    {
       "versionCode": 46,
       "versionName": "0.4.2",
       "minSdk": 28,
