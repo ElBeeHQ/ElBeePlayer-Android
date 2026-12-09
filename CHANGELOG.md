@@ -11,6 +11,35 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.4.2: A Livelier Phone App (9 December 2026)
+
+ElBee Player has livelier buttons, menus and progress bars on phones and tablets, and a more consistent, easier-to-read TV app.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- Improved: on a TV, the live picture now sits at the top of every page
+- Improved: on a TV, Back in the TV Guide gets you out in fewer presses
+- Improved: on a TV, long channel names that end differently can be told apart
+- Improved: on a phone, buttons, menus, lists and progress bars have a livelier look
+- Fixed: on a phone, pages no longer jump when you change page
+- Improved: a new bee and TV logo inside the app
+
+### Improved
+
+- **One small picture on TVs:** while you browse, the live picture sits at the top of every page and no longer covers anything.
+- **TV Guide keys:** Left from now reaches the channels, Rewind goes back an hour, and Back goes to the side menu.
+- **Long channel names on TVs:** the highlighted row scrolls its full name, so similar names can be told apart.
+- **The same warm glow on every TV page:** pages now look alike from one to the next.
+- **A new look on phones and tablets:** buttons, menus, lists, sheets, dialogs and progress bars move and change shape as you use them.
+- **A tidier Playlists page on phones:** each playlist has its own card, and Remove Playlist sits apart from the rest.
+- **The bee and TV logo:** the welcome screen and the rest of the app show the new drawing.
+
+### Fixed
+
+- **Page changes on phones:** pages no longer jump or slide in from a corner.
+
 ## v0.4.1: Easier to Get Around (8 December 2026)
 
 ElBee Player is easier to get around on TVs, has a new-look TV player and a tidier phone player, and no longer hides titles that don't show a language.

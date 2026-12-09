@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 46,
+      "versionName": "0.4.2",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.4.2/ElBeePlayer-0.4.2.apk",
+      "apkSize": 14259880,
+      "apkSha256": "a0afdb1344ba2def10c26f1cb1b3be193d5f1ca9758febbc390cea506a717df4",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "ElBee Player has livelier buttons, menus and progress bars on phones and tablets, and a more consistent, easier-to-read TV app.\n\n- Improved: on a TV, the live picture now sits at the top of every page\n- Improved: on a TV, Back in the TV Guide gets you out in fewer presses\n- Improved: on a TV, long channel names that end differently can be told apart\n- Improved: on a phone, buttons, menus, lists and progress bars have a livelier look\n- Fixed: on a phone, pages no longer jump when you change page\n- Improved: a new bee and TV logo inside the app",
+      "published": "2026-12-09"
+    },
+    {
       "versionCode": 45,
       "versionName": "0.4.1",
       "minSdk": 28,
