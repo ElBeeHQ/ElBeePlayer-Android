@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 48,
+      "versionName": "0.4.4",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.4.4/ElBeePlayer-0.4.4.apk",
+      "apkSize": 14423440,
+      "apkSha256": "a4402e4228c602e2ce2e62b771678d357d6364f0201711726970154c033ed5e7",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "ElBee Player opens Live TV and the TV Guide faster on TVs, lets you hold to move quickly through a film, and makes Back and sending a playlist more dependable.\n\n- Improved: on a TV, Live TV and the TV Guide open and come back faster\n- New: on a TV, hold Left or Right on the timeline to move quickly through a film\n- Fixed: on a TV, pressing Back again and again no longer reopens full screen\n- Improved: on a TV, a gentle glow moves behind Home's banner as you browse\n- Improved: on a TV, Movies and Series fit more posters on screen\n- Fixed: sending a playlist to your TV works while a VPN is on",
+      "published": "2026-12-10"
+    },
+    {
       "versionCode": 47,
       "versionName": "0.4.3",
       "minSdk": 28,

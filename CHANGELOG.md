@@ -11,6 +11,48 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.4.4: A Smoother TV App (10 December 2026)
+
+ElBee Player opens Live TV and the TV Guide faster on TVs, lets you hold to move quickly through a film, and makes Back and sending a playlist more dependable.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- Improved: on a TV, Live TV and the TV Guide open and come back faster
+- New: on a TV, hold Left or Right on the timeline to move quickly through a film
+- Fixed: on a TV, pressing Back again and again no longer reopens full screen
+- Improved: on a TV, a gentle glow moves behind Home's banner as you browse
+- Improved: on a TV, Movies and Series fit more posters on screen
+- Fixed: sending a playlist to your TV works while a VPN is on
+
+### New
+
+- **Moving through a film on TVs:** hold Left or Right on the player's timeline to glide through a film or a catch-up programme, faster the longer you hold, with the new time shown in amber; playback jumps there when you let go, and a short press still skips as before.
+- **Now Playing in the TV side menu:** when it is selected it says "Hold OK to close", the remote's Menu key opens Full Screen and Close Video, and the Stop key stops what is playing.
+- **Empty Favourites on TVs:** with nothing saved yet, Favourites offers Go to Live TV, Go to Movies and Go to Series.
+
+### Improved
+
+- **Live TV and the TV Guide on TVs:** both open faster with large playlists, and coming back from full screen shows your channels straight away.
+- **Home on TVs:** a soft glow sweeps behind the banner each time you move to another title and keeps drifting gently while you stay on one; it stays still when the device's animations are turned off.
+- **Movies and Series on TVs:** the page name and the category you are in share the top line, so two full rows of posters fit with a third peeking below.
+- **Settings › Playlists on TVs:** the open playlist's card is more compact, and Other Playlists is one tidy list with a count.
+- **Film and series pages on TVs:** moving back up to Play, Add to Favourites or the versions brings the title and description back into view.
+- **Player menus on TVs:** closing Subtitles, Audio Track, Feed, More or Channels puts you back on that button.
+- **When a film or episode can't play on TVs:** the message sits in the middle of the screen with room above it, and its tip talks about the film or episode rather than channels.
+- **The app's icon on TVs:** it now sits on ElBee's cream tile, so a TV's launcher no longer shows it on a black square.
+- **The Home banner on phones:** in landscape with a large font, the top of the banner stays clear until you scroll.
+- **Skipping:** pressing skip several times in quick succession now adds up from where the last press landed.
+
+### Fixed
+
+- **Back on TVs:** Back from the side menu while something plays now stops it, and the next Back asks you to press Back again to exit, instead of reopening full screen.
+- **Categories in Live TV and the TV Guide on TVs:** scrolling the category list no longer loads categories as you pass them, and Back or Left leaves your category, channel and time as they were.
+- **Highlighted categories on TVs:** the selected category's rounded ends are no longer cut off.
+- **History and Favourites on TVs:** the first card's left edge is no longer cut off when it is selected.
+- **Sending a playlist to your TV:** Send to Another Device now finds and reaches the TV while a VPN is on, as long as the VPN allows local network access.
+
 ## v0.4.3: A Steadier Phone Player (9 December 2026)
 
 ElBee Player has a steadier phone player, fixed Search, subtitle and audio names in your language, and a tidier phone app with History and reorderable playlists.
