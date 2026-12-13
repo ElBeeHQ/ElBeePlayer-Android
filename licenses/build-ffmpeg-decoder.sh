@@ -30,7 +30,7 @@ FFMPEG_SHA256=9b16b8731d78e596b4be0d720428ca42df642bb2d78342881ff7f5bc29fc9623
 MEDIA3_VERSION=1.11.1
 MEDIA3_SHA256=${MEDIA3_SHA256:-}                               # GitHub's tag archive; recorded in FFMPEG-BUILD.txt
 API=28                                                         # = minSdk
-ABIS=(arm64-v8a armeabi-v7a x86_64)
+ABIS=(arm64-v8a armeabi-v7a x86 x86_64)
 # Audio decoders only (why each, in docs/player.md): MPEG audio layers I-III, AC-3, DTS. E-AC-3 and AAC are left out
 # (decision D4): devices decode them with their own licensed decoders, and it keeps both out of the app.
 DECODERS=(mp1 mp2 mp3 ac3 dca)
@@ -89,6 +89,7 @@ for abi in "${ABIS[@]}"; do
     arm64-v8a)   triple=aarch64-linux-android; arch="--arch=aarch64 --cpu=armv8-a"; cflags=""; ldx="-Wl,-Bsymbolic" ;;
     armeabi-v7a) triple=armv7a-linux-androideabi; arch="--arch=arm --cpu=armv7-a"
                  cflags="-march=armv7-a -mfloat-abi=softfp"; ldx="-Wl,--fix-cortex-a8" ;;
+    x86)         triple=i686-linux-android; arch="--arch=x86 --cpu=i686 --disable-asm"; cflags="-mstackrealign"; ldx="" ;;
     x86_64)      triple=x86_64-linux-android; arch="--arch=x86_64 --cpu=x86-64 --disable-asm"; cflags=""; ldx="" ;;
   esac
   B="$TOOLCHAIN/build/ffmpeg-$FFMPEG_VERSION-$abi"
@@ -140,7 +141,7 @@ B0="$TOOLCHAIN/build/ffmpeg-$FFMPEG_VERSION-${ABIS[0]}"
   echo "Media3 archive sha256: $(shasum -a 256 "$TOOLCHAIN/src/media-$MEDIA3_VERSION.tar.gz" | cut -d' ' -f1)"
   echo "Android NDK $NDK_VERSION, API $API, ABIs: ${ABIS[*]}"
   echo "Licence (from FFmpeg's configure): $(sed -n 's/^#define FFMPEG_LICENSE "\(.*\)"/\1/p' "$B0/config.h")"
-  echo "Configure options (arm64-v8a; the others differ only in --arch/--cpu/cross-prefix and x86_64's --disable-asm):"
+  echo "Configure options (arm64-v8a; the others differ only in --arch/--cpu/cross-prefix, armeabi-v7a's -march/-mfloat-abi, x86's -mstackrealign and the x86 ABIs' --disable-asm):"
   sed -n 's/^#define FFMPEG_CONFIGURATION "\(.*\)"/\1/p' "$B0/config.h" | tr ' ' '\n' | grep -v -e '^--prefix' -e 'prefix=' -e '^--cc=' -e '^--cxx=' -e '^--nm=' -e '^--ar=' -e '^--ranlib=' -e '^--strip=' | sed 's/^/  /'
   echo "Enabled decoders: $(grep "^#define CONFIG_.*_DECODER 1" "$B0/config_components.h" | sed 's/#define CONFIG_\(.*\)_DECODER 1/\1/' | tr 'A-Z\n' 'a-z ')"
   echo "Libraries: libavcodec, libavutil, libswresample, linked statically into libffmpegJNI.so with Media3's ffmpeg_jni.cc"

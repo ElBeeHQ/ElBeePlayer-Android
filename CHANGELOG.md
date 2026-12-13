@@ -11,6 +11,46 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.4.5: Catch-Up and Language Choices (13 December 2026)
+
+ElBee Player adds a Catch-Up page on TVs and phones, makes choosing your languages simpler, and shows tonight's sport as soon as a TV signs in.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- New: on TVs and phones, a Catch-Up page lists what channels have just shown
+- New: Make It Yours has an Only button for your own language
+- Improved: on a TV, This Evening shows on Home right after you sign in
+- Improved: amber words and buttons are easier to read in Light
+- Fixed: on a TV, Home no longer closes when a playlist lists the same film twice
+- Fixed: on a phone, the Send to TV list no longer sits empty while loading
+
+### New
+
+- **Catch-Up on TVs:** a Catch-Up page follows the TV Guide in the side menu, with a banner for the latest programme and Play, Just Finished, and a row for each channel that keeps an archive; See All opens that channel's days, and OK plays from the start.
+- **Catch-Up on phones:** the same page is in the top bar's menu, Home gains a Catch-Up card under On Now when a channel keeps an archive, and the switch at the top of Live TV now reads Live TV | Radio | Catch-Up.
+- **Only your language:** in Make It Yours and Settings › Show Content In, an Only button un-ticks every language except your device's, or English if your playlist has none in your language; it is not shown when only one language is ticked.
+- **Account Ended screens:** when your provider says an account has expired or been switched off, Choose a Playlist on TVs and the phone app now say so instead of a general error.
+
+### Improved
+
+- **Languages follow your country:** in Make It Yours, picking a country ticks its languages and your device's, as far as your playlist has them, until you change a tick yourself.
+- **This Evening on TVs:** it shows on Home as soon as you sign in, All Fixtures opens at once, and focus starts on the sport row once it has cards, unless you have something to continue watching.
+- **Seasons and days on TVs:** the season buttons on a film or series page and the days on Fixtures are one connected group that scrolls sideways; Fixtures days with nothing on stay dim but can still be selected.
+- **Fixtures on phones:** the day picker is a connected group that scrolls sideways and opens on the chosen day.
+- **Light mode on phones:** amber buttons keep their bright colour, and amber words on Add Playlist, Hello, Loading, Help, Settings, Search and other pages are darker, so they read clearly on the cream pages.
+- **Loading screen on phones:** Cancel no longer sits over the version line, and the version is easier to read in Light and Dark; the status bar icons also follow Light or Dark when the device changes to night mode.
+- **Channel logos:** a logo drawn on a plain white or black square now gets the tile that matches it.
+- **Send to TV on phones:** the camera-link screen follows the app's Light or Dark look, and the playlist list shows a loading sign until your playlists are read.
+- **Home on TVs:** a row no longer slides along when focus moves to its second card, and the sport card shows its minutes in full.
+
+### Fixed
+
+- **Home on TVs:** Home no longer closes when a playlist lists the same film twice; More Like This, the episode row, the Feed list and Manage Categories on TVs, and lists on phones, are protected the same way.
+- **Live TV rows on TVs:** the row above the selected one no longer draws a second line.
+- **Server Sign-In on phones:** Back and Sign In stay in view above the keyboard and navigation bar while the form scrolls.
+
 ## v0.4.4: A Smoother TV App (10 December 2026)
 
 ElBee Player opens Live TV and the TV Guide faster on TVs, lets you hold to move quickly through a film, and makes Back and sending a playlist more dependable.

@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 49,
+      "versionName": "0.4.5",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.4.5/ElBeePlayer-0.4.5.apk",
+      "apkSize": 15652309,
+      "apkSha256": "1fc834b54e61835015596340da948375ade0c1a5e8bcebfcc870149f18248f3c",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "ElBee Player adds a Catch-Up page on TVs and phones, makes choosing your languages simpler, and shows tonight's sport as soon as a TV signs in.\n\n- New: on TVs and phones, a Catch-Up page lists what channels have just shown\n- New: Make It Yours has an Only button for your own language\n- Improved: on a TV, This Evening shows on Home right after you sign in\n- Improved: amber words and buttons are easier to read in Light\n- Fixed: on a TV, Home no longer closes when a playlist lists the same film twice\n- Fixed: on a phone, the Send to TV list no longer sits empty while loading",
+      "published": "2026-12-13"
+    },
+    {
       "versionCode": 48,
       "versionName": "0.4.4",
       "minSdk": 28,
