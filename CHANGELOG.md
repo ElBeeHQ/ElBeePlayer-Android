@@ -11,6 +11,39 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.4.6: Sleep Timer and Last Channel (14 December 2026)
+
+ElBee Player adds a sleep timer, a way back to your last channel and marking films and episodes as watched, on TVs and phones.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- New: a sleep timer in More stops playing when you choose
+- New: Last Channel takes you back to what you were watching before
+- New: mark films, episodes and whole seasons as watched or unwatched
+- New: a phone can send your settings along with a playlist
+- Improved: on a TV, holding Left or Right moves through a film steadily
+- Improved: on a TV, a channel that won't play says so more clearly
+
+### New
+
+- **Sleep Timer:** in the player's More, choose 15, 30, 45 or 60 minutes, or the end of the programme, film or episode; playing then stops and the player closes.
+- **Last Channel:** in More, go back to the live channel you watched before, and again to return; on TVs it is also at the top of the channel list and on the remote's Last Channel key, if it has one.
+- **Mark as Watched or Unwatched:** films, episodes and whole seasons can be marked from their page; hold OK or Menu on an episode on TVs, or hold the episode on phones.
+- **Send your settings with a playlist:** Send to Another Device on phones has an Include my settings switch; the TV or phone receiving them asks before using them, and your PIN, locks, favourites and history are never sent.
+- **Forget Viewing History:** Settings › General › Reset clears History, Continue Watching, watched marks and the teams Home has learnt, for every playlist, and keeps your favourites, followed teams, playlists and settings.
+
+### Improved
+
+- **Holding Left or Right on TVs:** moving through a film now speeds up with how long you hold, not how quickly your remote repeats, and works the same when the controls are hidden.
+- **"This channel isn't playing" on TVs:** when a channel does not arrive, a clear card offers Try Again and other choices, and the arrow keys stay on those buttons instead of changing channel.
+
+### Fixed
+
+- **First-time tip on TVs:** the tip shown when a channel won't play no longer covers the card's title.
+- **Adding a sent playlist on TVs:** "Add this playlist?" now always opens with Add playlist selected, not Don't add.
+
 ## v0.4.5: Catch-Up and Language Choices (13 December 2026)
 
 ElBee Player adds a Catch-Up page on TVs and phones, makes choosing your languages simpler, and shows tonight's sport as soon as a TV signs in.

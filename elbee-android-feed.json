@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 50,
+      "versionName": "0.4.6",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.4.6/ElBeePlayer-0.4.6.apk",
+      "apkSize": 15717845,
+      "apkSha256": "c69d389938651496736dd13aac23e46d6fbd6382dbefe04ce8a7dc482eeda86e",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "ElBee Player adds a sleep timer, a way back to your last channel and marking films and episodes as watched, on TVs and phones.\n\n- New: a sleep timer in More stops playing when you choose\n- New: Last Channel takes you back to what you were watching before\n- New: mark films, episodes and whole seasons as watched or unwatched\n- New: a phone can send your settings along with a playlist\n- Improved: on a TV, holding Left or Right moves through a film steadily\n- Improved: on a TV, a channel that won't play says so more clearly",
+      "published": "2026-12-14"
+    },
+    {
       "versionCode": 49,
       "versionName": "0.4.5",
       "minSdk": 28,
