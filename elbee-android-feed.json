@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 52,
+      "versionName": "0.4.8",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.4.8/ElBeePlayer-0.4.8.apk",
+      "apkSize": 15885781,
+      "apkSha256": "6dff7acd45772be0bb8c0722edd9c95828e4c2e2ec2af7bcda3990c38ae9da07",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "ElBee Player fills Home much sooner, switches playlists faster and finds more of your matches, including on channels that show only one team.\n\n- Improved: Home fills in sooner, one row at a time\n- Improved: the sport row is ready sooner after you switch playlist\n- New: matches can show on a team's own channel, even without a guide\n- Improved: LIVE shows only when your guide or the match schedule confirms it\n- Improved: more sports, competitions and languages are recognised\n- Fixed: on a TV, Home keeps your place while rows arrive",
+      "published": "2026-12-15"
+    },
+    {
       "versionCode": 51,
       "versionName": "0.4.7",
       "minSdk": 28,

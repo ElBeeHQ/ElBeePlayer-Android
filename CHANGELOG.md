@@ -11,6 +11,40 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.4.8: A Faster Home and Better Matches (15 December 2026)
+
+ElBee Player fills Home much sooner, switches playlists faster and finds more of your matches, including on channels that show only one team.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- Improved: Home fills in sooner, one row at a time
+- Improved: the sport row is ready sooner after you switch playlist
+- New: matches can show on a team's own channel, even without a guide
+- Improved: LIVE shows only when your guide or the match schedule confirms it
+- Improved: more sports, competitions and languages are recognised
+- Fixed: on a TV, Home keeps your place while rows arrive
+
+### New
+
+- **Team channels:** when the match schedule lists a match and your playlist has a channel named after one of its teams, that channel can show the match on the sport row and Fixtures, or is added to the channels you can watch it on.
+
+### Improved
+
+- **Home:** each row shows as soon as it is ready instead of waiting for the others, and anything that can wait is done after Home and the sport row.
+- **Switching playlists:** Home and the sport row are ready sooner after you make another playlist active.
+- **Fixtures:** while your playlist is being refreshed, the page says it is loading instead of saying there are no fixtures.
+- **LIVE on matches:** a match says LIVE only when the match schedule or your guide says so, so old matches shown overnight are no longer marked LIVE.
+- **More matches found:** competitions listed without team names, race and fight sessions, and matches written in more languages now appear on the sport row and Fixtures.
+- **Your country's matches:** when a category doesn't name its country, ElBee Player looks at its channels to tell, and My Country on Fixtures holds only channels known to be from your country.
+- **Repeats and second legs:** the match schedule now goes back a week, so repeats are easier to tell from a real second match between the same teams.
+
+### Fixed
+
+- **TV Home:** the highlighted card stays highlighted and in view while other rows and the sport row arrive.
+- **Categories and countries:** some categories were taken for another country's because of a short code in their name.
+
 ## v0.4.7: A Sharper Sport Row and Your Country First (15 December 2026)
 
 ElBee Player checks tonight's football against a shared schedule, keeps Home to your own country and gives each playlist its own Guide Time Offset.
