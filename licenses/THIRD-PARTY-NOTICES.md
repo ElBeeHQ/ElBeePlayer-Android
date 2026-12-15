@@ -64,10 +64,10 @@ licence texts after it, in Settings › General › About › Third-Party Notice
 
 - Licence: **Apache License 2.0**. Copyright Coil Contributors. https://coil-kt.github.io/coil/
 
-## Bouncy Castle Provider 1.86 (`bcprov-jdk18on`, module `:updater`)
+## Bouncy Castle Provider 1.86 (`bcprov-jdk18on`, module `:core`)
 
 - Licence: **MIT**. Copyright (c) 2000-2026 The Legion of the Bouncy Castle Inc. (https://www.bouncycastle.org).
-  Used to check the update feed's signature. Unmodified.
+  Used to check the signature of the shared sports schedule and, in the direct download, of the update feed. Unmodified.
 
 > Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
 > documentation files (the "Software"), to deal in the Software without restriction, including without limitation the

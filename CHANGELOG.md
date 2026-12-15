@@ -11,6 +11,33 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.4.7: A Sharper Sport Row and Your Country First (15 December 2026)
+
+ElBee Player checks tonight's football against a shared schedule, keeps Home to your own country and gives each playlist its own Guide Time Offset.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- New: the sport row checks football matches against a shared schedule
+- New: Fixtures has buttons for today's sports and your country
+- Improved: repeats and finished matches stay off the sport row
+- Improved: with a Preferred Country set, Home keeps to it
+- Improved: each playlist now has its own Guide Time Offset
+
+### New
+
+- **Match Schedule Verification:** the sport row and Fixtures check your guide's football matches against a schedule from elbeehq.com, so finished and postponed matches are left out and kick-off times are right. It is on by default in Settings › Live TV, and nothing about your playlists or channels is sent.
+- **Fixtures buttons:** under the days, choose all sports or one of today's, and, when some matches are only on other countries' channels, My Country or All Countries.
+
+### Improved
+
+- **Repeats and highlights:** repeats, recordings and highlights are recognised in several languages, and a later showing of a match you could already have watched is left out.
+- **One card for each match:** short slots are no longer mistaken for matches, and a finished match leaves the sport row when it ends.
+- **Build-up and kick-off:** when your guide gives a kick-off time, the card says when the match starts and shows LIVE only from then; you can already watch the build-up.
+- **Home keeps to your country:** with a Preferred Country, On Now, the banner and Recently Added keep to your country, your favourites, what you have watched and anything that names no country, adding nearby countries only when there is not enough; the sport row keeps to your country, your favourites and channels that name no country. Live TV, the TV Guide, Movies, Series and Search still show everything.
+- **Guide Time Offset:** each playlist has its own, and ElBee Player can offer to set it, up to 12 hours either way, when the match schedule shows your guide is out.
+
 ## v0.4.6: Sleep Timer and Last Channel (14 December 2026)
 
 ElBee Player adds a sleep timer, a way back to your last channel and marking films and episodes as watched, on TVs and phones.

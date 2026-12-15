@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 51,
+      "versionName": "0.4.7",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.4.7/ElBeePlayer-0.4.7.apk",
+      "apkSize": 15787477,
+      "apkSha256": "033e9769b4a6a6ee34a2e4a49df047eb5e6aa0524afc9235093432ef715a2433",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "ElBee Player checks tonight's football against a shared schedule, keeps Home to your own country and gives each playlist its own Guide Time Offset.\n\n- New: the sport row checks football matches against a shared schedule\n- New: Fixtures has buttons for today's sports and your country\n- Improved: repeats and finished matches stay off the sport row\n- Improved: with a Preferred Country set, Home keeps to it\n- Improved: each playlist now has its own Guide Time Offset",
+      "published": "2026-12-15"
+    },
+    {
       "versionCode": 50,
       "versionName": "0.4.6",
       "minSdk": 28,
