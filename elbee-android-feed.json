@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 53,
+      "versionName": "0.4.9",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.4.9/ElBeePlayer-0.4.9.apk",
+      "apkSize": 15984085,
+      "apkSha256": "53305e3050008c39232abc8b27072f21c022624737b23acf39659c0631c13fe5",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "ElBee Player brings back favourites that an update hid because of their language, puts your country's main sports first and makes Home and Back work better on a TV.\n\n- Fixed: favourites hidden by a language change after an update show again\n- Improved: Fixtures puts your country's main sports first and marks what's on now\n- Improved: on a TV, Home opens at the top\n- Improved: on a TV, press Back twice to leave the player\n- New: on a phone, add a favourite from a channel's long-press menu\n- Fixed: a VPN on Wi-Fi no longer brings up the data charge question",
+      "published": "2026-12-16"
+    },
+    {
       "versionCode": 52,
       "versionName": "0.4.8",
       "minSdk": 28,

@@ -11,6 +11,48 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.4.9: Favourites That Stay Put (16 December 2026)
+
+ElBee Player brings back favourites that an update hid because of their language, puts your country's main sports first and makes Home and Back work better on a TV.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- Fixed: favourites hidden by a language change after an update show again
+- Improved: Fixtures puts your country's main sports first and marks what's on now
+- Improved: on a TV, Home opens at the top
+- Improved: on a TV, press Back twice to leave the player
+- New: on a phone, add a favourite from a channel's long-press menu
+- Fixed: a VPN on Wi-Fi no longer brings up the data charge question
+
+### New
+
+- **Phone channel menu:** hold a channel on Live TV or Favourites to choose Add to Favourites or Remove from Favourites.
+- **On now in Fixtures:** matches your guide has on now come first in each sport and say On now. LIVE is still kept for matches that are confirmed as live.
+- **Sport in more alphabets:** sports, live matches and repeats are recognised in guides and categories written in Arabic, Hebrew, Cyrillic, Greek, Chinese, Japanese, Korean and several other scripts.
+
+### Improved
+
+- **TV Home:** Home opens at its first row, with Continue Watching further down, and goes back to the top when you return from another page.
+- **Leaving the TV player:** a second press of Back within about five seconds leaves the player, even if the controls have hidden.
+- **TV sport cards:** when a card has no team names, the top of Home shows your guide's own words about it.
+- **TV tips:** Left now closes a first-run tip, as Back does.
+- **Fixtures order:** your country's main sports come first, and matches with no known sport come last under Other.
+- **My Country:** Fixtures leaves out channels made for another region, unless the channel is one of your favourites.
+- **Sport row:** Home looks at more of your channels for today's matches, and cards that say only Sport come last.
+
+### Fixed
+
+- **TV player errors:** one press of Back leaves the player when a stream can't be played.
+- **Back from the TV player:** Home returns to the card you opened, even when the stream was slow to start.
+- **Phone match times:** times on Home and Fixtures are no longer cut off with large text or a 12-hour clock.
+- **Favourites:** your favourites show even when their language isn't ticked in Show Content In. If an earlier update left some out of your playlist, ElBee Player downloads it once more by itself to bring them back.
+- **Missing favourites:** a favourite your provider no longer lists stays on the Favourites page with its saved name, so you can choose whether to remove it.
+- **Parental Controls:** a favourite in a locked category no longer gets a match card on Home or Fixtures.
+- **Wi-Fi with a VPN:** ElBee Player looks at the connection under the VPN, so ordinary Wi-Fi isn't taken for mobile data. Mobile data always asks before an update.
+- **Switching playlists:** the old copy of a playlist's library is removed straight away, even if you switch part-way through.
+
 ## v0.4.8: A Faster Home and Better Matches (15 December 2026)
 
 ElBee Player fills Home much sooner, switches playlists faster and finds more of your matches, including on channels that show only one team.
