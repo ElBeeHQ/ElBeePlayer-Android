@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 54,
+      "versionName": "0.5.0",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.5.0/ElBeePlayer-0.5.0.apk",
+      "apkSize": 16066005,
+      "apkSha256": "38481722a403eb1dc6ba55a2c25ff9334831add2f9db4a9b0ae314fa356ed94f",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "ElBee Player keeps your favourites on the right channels when your provider renumbers them, and shows more of your matches on Home and in Fixtures.\n\n- New: favourites follow a channel, film or series your provider has renumbered\n- New: matches on your country's general channels can show on Home and in Fixtures\n- Improved: the sport row is there at once when you come back to Home\n- Improved: matches come before other sport programmes on Home\n- Fixed: an empty list from your provider no longer removes your films, series or channels\n- Fixed: TV Guide, Radio and Series no longer go blank after a refresh",
+      "published": "2026-12-17"
+    },
+    {
       "versionCode": 53,
       "versionName": "0.4.9",
       "minSdk": 28,

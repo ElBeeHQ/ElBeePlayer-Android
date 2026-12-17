@@ -11,6 +11,44 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.5.0: Favourites That Follow (17 December 2026)
+
+ElBee Player keeps your favourites on the right channels when your provider renumbers them, and shows more of your matches on Home and in Fixtures.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- New: favourites follow a channel, film or series your provider has renumbered
+- New: matches on your country's general channels can show on Home and in Fixtures
+- Improved: the sport row is there at once when you come back to Home
+- Improved: matches come before other sport programmes on Home
+- Fixed: an empty list from your provider no longer removes your films, series or channels
+- Fixed: TV Guide, Radio and Series no longer go blank after a refresh
+
+### New
+
+- **Favourites that follow:** when your provider gives a channel, film or series a new number, your favourite moves with it. If ElBee Player can't be sure which one it is, the favourite stays as it was.
+- **Matches on general channels:** Home and Fixtures now look at some of your country's general channels too, not only its sports channels. Some of these cards may name only the competition.
+
+### Improved
+
+- **Back to Home:** the sport row shows its last matches straight away while it looks for new ones, and so does Fixtures.
+- **Matches first:** on Home's sport row, matches take their places ahead of other sport programmes that may not be live.
+- **Fixtures while guides arrive:** Fixtures finishes reading and shows your matches, even while more of your guide is still coming in.
+
+### Fixed
+
+- **TV Home:** the top of Home describes the right card when a new row arrives above it.
+- **Empty lists:** if your provider sends an empty list of channels, films or series, ElBee Player keeps what you had. It is removed only if the list stays empty for a week.
+- **After a refresh:** TV Guide, Radio and Series show the new list by themselves, without being reopened.
+- **Programmes about sport:** sport films and history programmes are now much less likely to show among your matches.
+- **After midnight:** the sport row is headed Today until 5 am, not This Evening.
+
+### Known issues
+
+- **Favourites with the same name:** if a favourite channel disappears and another country's channel with the same name takes its number, the favourite plays that channel until yours returns.
+
 ## v0.4.9: Favourites That Stay Put (16 December 2026)
 
 ElBee Player brings back favourites that an update hid because of their language, puts your country's main sports first and makes Home and Back work better on a TV.
