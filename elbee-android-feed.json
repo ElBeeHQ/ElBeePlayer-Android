@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 55,
+      "versionName": "0.5.1",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.5.1/ElBeePlayer-0.5.1.apk",
+      "apkSize": 16082389,
+      "apkSha256": "2d649aac01b9929cd2b0f1ac0273be9509b60490f7ae844062df29819f4d4d80",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "Up Next now waits for the real end credits before it offers the next episode, and matches on general channels in more languages can show.\n\n- New: Detect End Credits can be turned off in Settings › Playback\n- Improved: Up Next waits for real end credits and counts down for longer\n- Improved: matches on general channels in more languages can show on Home\n- Fixed: the update window's buttons on TV are no longer cut off\n- Fixed: leaving the TV player after a stream fails clears Now Playing",
+      "published": "2026-12-18"
+    },
+    {
       "versionCode": 54,
       "versionName": "0.5.0",
       "minSdk": 28,

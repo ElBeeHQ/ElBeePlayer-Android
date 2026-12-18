@@ -11,6 +11,44 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.5.1: Up Next That Waits (18 December 2026)
+
+Up Next now waits for the real end credits before it offers the next episode, and matches on general channels in more languages can show.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- New: Detect End Credits can be turned off in Settings › Playback
+- Improved: Up Next waits for real end credits and counts down for longer
+- Improved: matches on general channels in more languages can show on Home
+- Fixed: the update window's buttons on TV are no longer cut off
+- Fixed: leaving the TV player after a stream fails clears Now Playing
+
+### New
+
+- **Detect End Credits:** a new switch in Settings › Playback stops ElBee Player looking for end credits, so Up Next shows only in an episode's last 30 seconds.
+
+### Improved
+
+- **Sport cards on TV:** "Build-up ·" stays on one line with its time, and long titles no longer run into the channel logo or the progress bar.
+- **Up Next at the credits:** Up Next looks for end credits only near the very end of an episode, ignores black bars around the picture, and waits for 8 seconds of credits before it shows.
+- **Up Next countdown:** the countdown now lasts 10 seconds, holds while you pause, stops if you go back, and goes away if the story carries on after the credits.
+- **Without end credits:** Up Next shows in an episode's last 30 seconds, and the next episode starts only in its final 5 seconds.
+- **Matches in more languages:** films, news, children's programmes and documentaries on general channels are now recognised in more languages, so more of their matches can show on Home and in Fixtures.
+- **Matches that mention past seasons:** a live match is no longer left out because its description mentions an earlier year.
+
+### Fixed
+
+- **Update window on TV:** its buttons are no longer cut off at the bottom when the notes are long.
+- **After a failed stream on TV:** leaving the player clears Now Playing from the top of the screen.
+- **Arabic on TV:** channel initials in Arabic are no longer cut off on sport cards.
+- **Numbered channels:** a channel whose name ends in a number word, such as "Two", is no longer counted as its main channel when the sport row picks general channels.
+
+### Known issues
+
+- **Favourites with the same name:** if a favourite channel disappears and another country's channel with the same name takes its number, the favourite plays that channel until yours returns.
+
 ## v0.5.0: Favourites That Follow (17 December 2026)
 
 ElBee Player keeps your favourites on the right channels when your provider renumbers them, and shows more of your matches on Home and in Fixtures.
