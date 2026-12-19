@@ -11,6 +11,43 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.5.3: Fixtures That Were Missing (19 December 2026)
+
+Fixtures now finds many matches it was leaving out, and opens at the top of the day.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- Fixed: matches on teams' own channels are found however the channel's name is written
+- Fixed: channel lists named only for a league now count as sport
+- Fixed: Fixtures opens at the top of the day, not part-way down
+- Fixed: a first team's match against an under-21 side is found
+
+### Fixed
+
+- **Channels named after a team:** a team's own channel is now matched to its game when a league's short name comes before the team, with or without a number or colon, and when "TV" comes after it.
+- **Lists named for a league:** a category called only by a league's name, such as "League One", now counts as sport, so its channels can show matches on Home and in Fixtures.
+- **Fixtures opening part-way down:** on TV, phone and tablet, the list stays at the top while the day's matches load, so the first leagues are no longer hidden above the screen.
+- **First team against under-21s or reserves:** the first team's own channel is now matched to the game.
+- **One club written two ways:** a club whose name has full stops in one place and none in another, such as "F.C." and "FC", is now treated as one team.
+
+### Also new in 0.5.2
+
+Version 0.5.2 came out earlier the same day, so its changes are here too.
+
+- **Your leagues first:** within a sport, Fixtures lists your own country's leagues first, starting with the top one. This follows your Preferred Country and needs Match Schedule Verification, in Settings › Live TV.
+- **More matches found:** matches are also read from channels named with two teams and a dash, and from guide descriptions that name both teams.
+- **Shorter names:** team names no longer end in "FC" or "AFC", and channel names on sport cards and in Fixtures drop the country and list tags before them.
+- **Larger logos:** channel logos in Fixtures are bigger and easier to make out.
+- **Tidier Fixtures:** on phone and tablet, "On now" sits under the start time, and matches with no competition named come last in their sport.
+- **Repeats after the matches:** an entry that names only a competition is left out when it starts after all of that day's matches have finished, unless the guide says it is live.
+
+### Known issues
+
+- **Some leagues depend on the channel's name:** women's football and some lower leagues show only when your guide or a channel's name gives both teams.
+- **Favourites with the same name:** if a favourite channel disappears and another country's channel with the same name takes its number, the favourite plays that channel until yours returns.
+
 ## v0.5.2: More Matches, Better Sorted (19 December 2026)
 
 Fixtures finds more of the matches your channels are showing, and lists your own country's leagues first.
