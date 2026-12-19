@@ -11,6 +11,43 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.5.2: More Matches, Better Sorted (19 December 2026)
+
+Fixtures finds more of the matches your channels are showing, and lists your own country's leagues first.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- New: your own country's leagues come first in Fixtures, top league first
+- Improved: more matches are found from channel names and guide descriptions
+- Improved: team and channel names are shorter and easier to read
+- Improved: channel logos in Fixtures are larger
+- Fixed: more repeats shown after the day's matches are left out
+
+### New
+
+- **Your leagues first:** within a sport, Fixtures lists your own country's leagues first, starting with the top one. This follows your Preferred Country and needs Match Schedule Verification, in Settings › Live TV.
+
+### Improved
+
+- **Phone and tablet Fixtures:** "On now" sits under the start time instead of on a line of its own.
+- **Channels named after a team:** a team's own channel is matched to its game in more cases, such as when a league's name or a short tag comes before the team.
+- **Channels named after a match:** a channel named with two teams and a dash is matched to their game, and a channel with its own TV guide can now be matched by its name too.
+- **Guide entries that name only a competition:** when the description names both teams, Home and Fixtures show the match instead of just the competition.
+- **Matches with no competition named:** these now come last in their sport, under a heading such as "More Football".
+- **Shorter names:** team names no longer end in "FC" or "AFC", and channel names on sport cards and in Fixtures drop the country and list tags before them.
+- **Larger logos:** channel logos in Fixtures are bigger and easier to make out.
+
+### Fixed
+
+- **Repeats after the matches:** an entry that names only a competition is left out when it starts after all of that day's matches have finished, unless the guide says it is live.
+
+### Known issues
+
+- **Some leagues are not in the match schedule yet:** their matches show only when your guide or a channel's name gives both teams.
+- **Favourites with the same name:** if a favourite channel disappears and another country's channel with the same name takes its number, the favourite plays that channel until yours returns.
+
 ## v0.5.1: Up Next That Waits (18 December 2026)
 
 Up Next now waits for the real end credits before it offers the next episode, and matches on general channels in more languages can show.
