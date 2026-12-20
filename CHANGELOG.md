@@ -11,6 +11,51 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.5.4: Quicker, Truer Fixtures (20 December 2026)
+
+Matches appear sooner after you open ElBee Player, at the right time and on the channel most likely to be showing them.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- Improved: matches appear sooner on Home and in Fixtures
+- Fixed: a match on both teams' own channels now plays the home team's
+- Fixed: matches show at the right time when one channel's guide is hours out
+- Fixed: the same match no longer shows twice for a late guide or a repeat
+- Fixed: sports channels with a league's initials are no longer hidden as another country's
+
+### Improved
+
+- **Matches appear sooner:** Home and Fixtures show their first matches a few seconds earlier after the app opens, and those on teams' own channels come with them instead of later.
+
+### Fixed
+
+- **Matches on both teams' own channels:** the home team's channel now plays first, unless the away team's is one of your favourites. A channel comes last while another of its club's teams is playing, as it may be showing that match instead.
+- **A channel whose guide is hours out:** its matches now show at the right time on Home and in Fixtures, even when your other channels' guides are correct. This needs Match Schedule Verification, in Settings › Live TV. The TV Guide still shows your provider's times.
+- **The same match twice:** a repeat that starts soon after a match has finished no longer gets a place of its own.
+- **Sports channels that went missing:** some leagues share their initials with a country or language, so their channels and categories could be hidden when only some languages were ticked in Settings › Playlists › Show Content In. They are now kept, and come back the next time your playlist refreshes.
+
+### Also new in 0.5.3 and 0.5.2
+
+Both came out the day before this version, so their changes are here too.
+
+- **Your leagues first:** within a sport, Fixtures lists your own country's leagues first, starting with the top one. This follows your Preferred Country and needs Match Schedule Verification, in Settings › Live TV.
+- **Teams' own channels:** a team's channel is matched to its game however the name is written: with a league's short name, a number or a tag before the team, with "TV" after it, or with full stops in the club's name.
+- **More matches found:** matches are also read from channels named with two teams and a dash, and from guide descriptions that name both teams.
+- **Lists named for a league:** a category called only by a league's name now counts as sport.
+- **First team against under-21s or reserves:** the first team's own channel is now matched to the game.
+- **Fixtures opens at the top:** the list no longer starts part-way down the day while its matches load.
+- **Easier to read:** team and channel names are shorter, and channel logos in Fixtures are larger.
+- **Tidier Fixtures:** on phone and tablet, "On now" sits under the start time, and matches with no competition named come last in their sport.
+- **Repeats after the matches:** an entry that names only a competition is left out when it starts after all of that day's matches have finished, unless the guide says it is live.
+
+### Known issues
+
+- **A guide that names the wrong match:** when your provider's guide gives a channel the wrong match, Home and Fixtures show it on that channel too.
+- **Some leagues depend on the channel's name:** women's football and some lower leagues show only when your guide or a channel's name gives both teams.
+- **Favourites with the same name:** if a favourite channel disappears and another country's channel with the same name takes its number, the favourite plays that channel until yours returns.
+
 ## v0.5.3: Fixtures That Were Missing (19 December 2026)
 
 Fixtures now finds many matches it was leaving out, and opens at the top of the day.

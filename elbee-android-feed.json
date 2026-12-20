@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 58,
+      "versionName": "0.5.4",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.5.4/ElBeePlayer-0.5.4.apk",
+      "apkSize": 16119253,
+      "apkSha256": "50daf6aacb22b77bc7dad08b72815df15fff2bcb702334421ed025215a80c3b1",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "Matches appear sooner after you open ElBee Player, at the right time and on the channel most likely to be showing them.\n\n- Improved: matches appear sooner on Home and in Fixtures\n- Fixed: a match on both teams' own channels now plays the home team's\n- Fixed: matches show at the right time when one channel's guide is hours out\n- Fixed: the same match no longer shows twice for a late guide or a repeat\n- Fixed: sports channels with a league's initials are no longer hidden as another country's\n\n\nAlso in 0.5.3:\n\nFixtures now finds many matches it was leaving out, and opens at the top of the day.\n\n- Fixed: matches on teams' own channels are found however the channel's name is written\n- Fixed: channel lists named only for a league now count as sport\n- Fixed: Fixtures opens at the top of the day, not part-way down\n- Fixed: a first team's match against an under-21 side is found\n\n\nAlso in 0.5.2:\n\nFixtures finds more of the matches your channels are showing, and lists your own country's leagues first.\n\n- New: your own country's leagues come first in Fixtures, top league first\n- Improved: more matches are found from channel names and guide descriptions\n- Improved: team and channel names are shorter and easier to read\n- Improved: channel logos in Fixtures are larger\n- Fixed: more repeats shown after the day's matches are left out",
+      "published": "2026-12-20"
+    },
+    {
       "versionCode": 57,
       "versionName": "0.5.3",
       "minSdk": 28,
