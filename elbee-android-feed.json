@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 59,
+      "versionName": "0.5.5",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.5.5/ElBeePlayer-0.5.5.apk",
+      "apkSize": 16184789,
+      "apkSha256": "6b541bc9d2696e0649f69309081a5902cc5ef29719f24542d99763e653f30dbf",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "Matches play from a broadcaster's channel before a team's own, more of them are found, and a live channel that keeps buffering can offer you another stream.\n\n- New: a live channel that keeps buffering offers another stream of the same programme\n- Improved: matches play from a broadcaster's channel before a team's own\n- Improved: more matches are found, from guide descriptions and more of your channel lists\n- Improved: Home and Fixtures are steadier while the guide is read and when a match ends\n- Fixed: a match reminder is set for kick-off, not for the start of the build-up",
+      "published": "2026-12-22"
+    },
+    {
       "versionCode": 58,
       "versionName": "0.5.4",
       "minSdk": 28,

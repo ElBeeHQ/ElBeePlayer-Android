@@ -11,6 +11,56 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.5.5: Better Channels for Matches (22 December 2026)
+
+Matches play from a broadcaster's channel before a team's own, more of them are found, and a live channel that keeps buffering can offer you another stream.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- New: a live channel that keeps buffering offers another stream of the same programme
+- Improved: matches play from a broadcaster's channel before a team's own
+- Improved: more matches are found, from guide descriptions and more of your channel lists
+- Improved: Home and Fixtures are steadier while the guide is read and when a match ends
+- Fixed: a match reminder is set for kick-off, not for the start of the build-up
+
+### New
+
+- **Another stream when a channel keeps buffering:** when a live channel stops to buffer three times within three minutes, or one stop drags on, a small card offers another feed of that channel, or another channel showing the same match. Choose Switch to change; Not Now (a cross on phones and tablets) keeps the channel. Left alone, the card goes after about 12 seconds and nothing changes. On a TV, the card says how to reach it: OK, then Up (twice on a channel with catch-up). With nothing to switch to, no card appears.
+
+### Improved
+
+- **Broadcasters before teams' own channels:** when both are showing a match, the broadcaster's channel now plays first, even if the team's own is a favourite or has a sharper picture. The team's channel is still there under Watch On. Channels from your own country still come before those from others.
+- **More matches found:** an evening of live sport is now matched to its game when the guide's description names both teams, even if its title doesn't. This needs Match Schedule Verification, in Settings › Live TV.
+- **Sports channels in other lists:** sports channels kept in a list with a general name, such as "4K UHD", are now checked for matches too.
+- **Steadier Fixtures:** the list, the day you chose and your place in it stay put while the guide is read again. If the guide can't be read, Fixtures no longer says there are no matches.
+- **Switching playlist:** the app stops loading the old playlist's matches before it opens the new one, so the two don't compete for your connection.
+
+### Fixed
+
+- **TV Home when a match ends:** if the match you're on finishes and leaves Home, the highlight moves to what comes next instead of getting lost.
+- **Match reminders:** Remind Me on a match is now set for kick-off, not for the start of the programme's build-up.
+- **Women's and youth competitions:** a programme whose title gives only a women's or youth competition is no longer shown as a men's match.
+- **Locked and hidden categories:** a match from a category you have just locked or hidden no longer shows on Home for a moment the next time the app opens.
+
+### Also new in 0.5.4
+
+Version 0.5.4 came out two days before this one, so its changes are here too.
+
+- **Matches appear sooner:** Home and Fixtures show their first matches a few seconds earlier after the app opens.
+- **Matches on both teams' own channels:** the home team's channel plays before the away team's, unless the away team's is one of your favourites.
+- **A channel whose guide is hours out:** its matches show at the right time on Home and in Fixtures. This needs Match Schedule Verification, in Settings › Live TV.
+- **The same match twice:** a repeat that starts soon after a match has finished no longer gets a place of its own.
+- **Sports channels that went missing:** channels and categories with a league's initials are no longer hidden as another country's.
+
+### Known issues
+
+- **A guide that names the wrong match:** when your provider's guide gives a channel the wrong match, Home and Fixtures show it on that channel too.
+- **Women's and youth matches named by their clubs:** when a guide's title gives the two clubs without saying "Women" or the age group beside them, the match can still be shown as the men's, even when the title names a women's or youth competition.
+- **Some leagues depend on the channel's name:** women's football and some lower leagues show only when your guide or a channel's name gives both teams.
+- **Favourites with the same name:** if a favourite channel disappears and another country's channel with the same name takes its number, the favourite plays that channel until yours returns.
+
 ## v0.5.4: Quicker, Truer Fixtures (20 December 2026)
 
 Matches appear sooner after you open ElBee Player, at the right time and on the channel most likely to be showing them.
