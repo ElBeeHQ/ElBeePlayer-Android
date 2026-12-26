@@ -7,6 +7,17 @@
   },
   "releases": [
     {
+      "versionCode": 60,
+      "versionName": "0.6.0",
+      "minSdk": 28,
+      "apkUrl": "https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/download/v0.6.0/ElBeePlayer-0.6.0.apk",
+      "apkSize": 16442893,
+      "apkSha256": "762e9cf3f3503d703e63dccb7f59fd91b5d53e7ac6d57508a51e66f054ba1ee6",
+      "signingCertSha256": "8dab221814a6662739f15d90f75c1b3cc14d05ca0a10fb10af8ea79ac5fbbb57",
+      "notes": "The player has a new look on TVs, phones and tablets, shows when you're behind live, and starts a channel again by itself when your internet comes back.\n\n- New: a redesigned player on TVs, phones and tablets\n- New: Back to Live shows how far behind you are, and catches you up\n- New: a live channel plays again by itself when your internet comes back\n- Improved: on a TV, Home and Search keep words whole and the remote's place\n- Improved: subtitles stay clear of the controls, menus and messages\n- Fixed: Fixtures leaves out more old matches and repeats",
+      "published": "2026-12-26"
+    },
+    {
       "versionCode": 59,
       "versionName": "0.5.5",
       "minSdk": 28,

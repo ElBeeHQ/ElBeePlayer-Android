@@ -11,6 +11,74 @@ and tablet, then both. Everyday UK English; no internal names, real film, channe
 examples; menus as Settings › General › Updates; numbers with separators. Nothing a viewer can't notice.
 "### In short" is the update prompt's text and the Play "What's new"; scripts/release_notes.py refuses an entry without it. -->
 
+## v0.6.0: A New Player (26 December 2026)
+
+The player has a new look on TVs, phones and tablets, shows when you're behind live, and starts a channel again by itself when your internet comes back.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- New: a redesigned player on TVs, phones and tablets
+- New: Back to Live shows how far behind you are, and catches you up
+- New: a live channel plays again by itself when your internet comes back
+- Improved: on a TV, Home and Search keep words whole and the remote's place
+- Improved: subtitles stay clear of the controls, menus and messages
+- Fixed: Fixtures leaves out more old matches and repeats
+
+### New
+
+- **TV player:** the controls are laid out afresh, with Channels, Favourite and Feed on one side of Play and Subtitles, Audio Track and More on the other. Their menus open as small panels at the side, over a picture that is no longer dimmed, and Channels is a long list down the left. The button the remote is on is now the brightest thing on screen.
+- **Phone and tablet player:** in Full Screen, Channels, Feed, Subtitles, Audio, Episodes and More open in a panel beside the picture. Upright, they open below it, so the picture stays in view. More has speed, picture fit and the sleep timer as rows of buttons.
+- **Back to Live:** when you pause a live channel or fall behind, the red LIVE gives way to a grey button with the time behind, such as "−4:05 · LIVE". Choose it to watch the channel as it airs now.
+- **Playing again after the internet drops:** when your device loses its network, a live channel or radio station you were playing keeps its last picture, says "No internet connection", and plays again at the live moment once the network is back.
+- **Help when a channel keeps buffering:** if there is no other stream to switch to, the card now offers Check Connection, and Backup Address when your playlist has one it hasn't tried.
+
+### Improved
+
+- **TV Home with larger text:** headings, descriptions and the years under posters are shown whole.
+- **TV Search:** Down goes to the first result, and Back from a film or series returns to the card you chose, however far along the row it is.
+- **Long category names on a TV:** in Live TV, the TV Guide, Movies, Series and Locked Categories, a category name that doesn't fit scrolls when the remote is on it.
+- **TV lists:** a long channel name ends in "…" until it moves, and rows grow with your text size.
+- **TV History:** a channel's card widens so its time, and most names, are whole.
+- **Phone Home on its side:** the buttons on the large banner stay clear of the mini-player.
+- **Phone Home's top buttons:** Search, Settings and More are easier to read over a bright banner.
+- **Phone category names:** in Live TV, a long category name is easier to read beside Favourites.
+- **Phone mini-player:** its picture is the right shape, and the page ends above it instead of showing behind it.
+- **Phone mini-player's picture:** it is larger while the phone is upright, and its corners follow the bar's on every page.
+- **Dragging the phone player down:** the picture goes straight to its place in the mini-player, even if your finger strays to the side.
+- **Phone player in split screen:** no button lies over another.
+- **Subtitles:** they move clear of the controls, menus and messages, and keep their size. Picture subtitles keep their shape.
+- **Pause while loading:** when a stream stops to load, the button still says Pause, and pressing it pauses.
+- **More matches found:** a channel named for a match is found even when its name gives a day later in the week, a clock from another time zone or one team's name shortened. This needs Match Schedule Verification, in Settings › Live TV.
+- **Matches with a past:** a live match is no longer left out because its description recalls an old season or a long wait for a win.
+- **Live cup replays:** a cup tie played again is now shown when it is live, if the match schedule has the replay.
+
+### Fixed
+
+- **TV header in Movies and Series:** the category beside the title is always the one on the page.
+- **Choosing another category:** in Live TV, the TV Guide and Radio, the category you choose opens at the top of its list instead of part of the way down. The category you started the playing channel from opens at that channel.
+- **Changing text size on a phone:** changing the text size, display size or bold text while something plays leaves the player as it was. Before, it shrank to the mini-player or, on Live TV, stopped taking taps.
+- **Stuck on Loading:** on some phones a channel could stay on Loading with no picture. It now starts.
+- **Locked categories on a phone:** the player's Channels list no longer shows or plays a category that has locked again.
+- **TV focus edge:** the amber edge around the item the remote is on is even all the way round on every TV.
+- **Phone, Full Screen:** "Back on…" no longer shows a loading shape once the channel plays.
+- **Phone, another stream:** the offer for a channel that keeps buffering waits until you close an open menu, whichever way up you hold the phone.
+- **Phone, Episodes:** the season you chose stays chosen when you turn the phone.
+- **Phone, Channels in the player:** the list follows Show Channel Numbers and Show Channel Logos.
+- **Phone, two quick channel choices:** the last one plays, whichever list or button you used.
+- **Last picture while reconnecting:** when a live channel reconnects, the mini-player in Search and every other view of the player keep the last picture instead of going black.
+- **Fewer old matches in Fixtures:** matches from other days, old games shown again and channels that never say when their match is no longer stand among today's, and a match listed with its league's initials shows once.
+
+### Known issues
+
+- **Wi-Fi with no internet behind it:** if your device stays on Wi-Fi while the internet itself is down, the player can't tell. It tries for a while, then says the channel isn't coming through; choose Try Again.
+- **A guide that names the wrong match:** when your provider's guide gives a channel the wrong match, Home and Fixtures show it on that channel too.
+- **Women's and youth matches named by their clubs:** when a guide's title gives the two clubs without saying "Women" or the age group beside them, the match can still be shown as the men's, even when the title names a women's or youth competition.
+- **A cup tie played again:** with Match Schedule Verification on, a live replay can still be missing if the match schedule has only the first game.
+- **Some leagues depend on the channel's name:** women's football and some lower leagues show only when your guide or a channel's name gives both teams.
+- **Favourites with the same name:** if a favourite channel disappears and another country's channel with the same name takes its number, the favourite plays that channel until yours returns.
+
 ## v0.5.5: Better Channels for Matches (22 December 2026)
 
 Matches play from a broadcaster's channel before a team's own, more of them are found, and a live channel that keeps buffering can offer you another stream.
