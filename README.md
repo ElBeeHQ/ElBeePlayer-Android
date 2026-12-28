@@ -36,9 +36,20 @@ channels or content of its own: it's the player, and your service is the content
 One app for your phone, your tablet and your TV. It's free for personal use, with no account, no adverts and no
 tracking.
 
-<p>
-  <a href="https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Android-FFB020?style=for-the-badge" alt="Download for Android" height="36"></a>
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>The easiest way</strong><br>
+      <a href="https://elbeehq.com/google-play"><img src="assets/google-play-badge.png" alt="Get it on Google Play" width="193"></a><br>
+      <sub>Phones, tablets, Android TV and Google TV</sub>
+    </td>
+    <td align="center" width="50%">
+      <strong>From ElBeeHQ</strong><br>
+      <a href="https://elbeehq.com/apk"><img src="assets/download-apk-badge.svg" alt="Download APK" width="193"></a><br>
+      <sub>The same devices, and Fire TV</sub>
+    </td>
+  </tr>
+</table>
 
 ## Why ElBee Player
 
@@ -82,8 +93,16 @@ tracking.
 
 ## Download and install
 
-One APK works on phones, tablets, Android TV, Google TV and Fire TV. It isn't from an app store, so Android asks you
-to allow the install once.
+### From Google Play
+
+For phones, tablets, Android TV and Google TV. Open [ElBee Player on Google Play](https://elbeehq.com/google-play) and
+choose **Install**. On a TV, open Google Play there and search for **ElBee Player**. Google Play keeps the app up to
+date; a new version can arrive there a little later than here.
+
+### From the APK
+
+One APK works on phones, tablets, Android TV, Google TV and Fire TV. This copy doesn't come from an app store, so
+Android asks you to allow the install once.
 
 1. **Phone or tablet:** download the APK from the [latest release](https://github.com/ElBeeHQ/ElBeePlayer-Android/releases/latest)
    or [elbeehq.com/android](https://elbeehq.com/android) and open it. Allow your browser to install apps when Android
@@ -105,9 +124,10 @@ Needs Android 9 or later, and your own TV service.
 
 ## Updates
 
-ElBee Player updates itself from this page. Each update is checked against ElBee Player's own signing key before it's
-offered, and your playlists and settings are kept. You can turn automatic checks off in **Settings › General ›
-Updates**. Every change is listed in [What's New](CHANGELOG.md).
+A copy from Google Play is updated by Google Play. A copy installed from the APK updates itself from this page: each
+update is checked against ElBee Player's own signing key before it's offered, and you can turn automatic checks off in
+**Settings › General › Updates**. Either way, your playlists and settings are kept. Every change is listed in
+[What's New](CHANGELOG.md).
 
 ## Also from ElBeeHQ
 
@@ -122,9 +142,9 @@ Updates**. Every change is listed in [What's New](CHANGELOG.md).
 
 <sub>ElBee Player is a media player only. It includes no channels, films or other content; use it only with services
 and media you have the right to use. ElBeeHQ is not affiliated with, endorsed by or sponsored by any broadcaster,
-content owner, TV service, Google, Amazon, GitHub or the FFmpeg project. Android, Android TV and Google TV are
-trademarks of Google LLC. Fire TV and Fire OS are trademarks of Amazon.com, Inc. or its affiliates. GitHub is a
-trademark of GitHub, Inc. Other names belong to their owners and are used only to describe compatibility.</sub>
+content owner, TV service, Google, Amazon, GitHub or the FFmpeg project. Android, Android TV, Google TV and
+Google Play are trademarks of Google LLC. Fire TV and Fire OS are trademarks of Amazon.com, Inc. or its affiliates.
+GitHub is a trademark of GitHub, Inc. Other names belong to their owners and are used only to describe compatibility.</sub>
 
 <sub>© 2026 ElBeeHQ. Free for personal, non-commercial use; see [LICENSE](LICENSE). ElBee Player includes FFmpeg
 (audio decoders only; LGPL 2.1 or later, unmodified, with its source and build script in [licenses/](licenses/) and
