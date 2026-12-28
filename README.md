@@ -38,12 +38,12 @@ tracking.
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" valign="top" width="50%">
       <strong>The easiest way</strong><br>
       <a href="https://elbeehq.com/google-play"><img src="assets/google-play-badge.png" alt="Get it on Google Play" width="193"></a><br>
       <sub>Phones, tablets, Android TV and Google TV</sub>
     </td>
-    <td align="center" width="50%">
+    <td align="center" valign="top" width="50%">
       <strong>From ElBeeHQ</strong><br>
       <a href="https://elbeehq.com/apk"><img src="assets/download-apk-badge.svg" alt="Download APK" width="193"></a><br>
       <sub>The same devices, and Fire TV</sub>
